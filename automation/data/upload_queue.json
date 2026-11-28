@@ -3370,9 +3370,9 @@
       "seo_path": "videos\\14_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "CzUxWqNLzt4",
+      "youtube_url": "https://www.youtube.com/watch?v=CzUxWqNLzt4",
       "scheduled_publish_est": "2027-02-14T15:30:00-05:00",
       "publish_at": "2027-02-14T20:30:00Z",
       "video_specs": {
@@ -3382,7 +3382,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-11-28T23:33:31.193445+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "15_02_27_short",
@@ -3395,9 +3398,9 @@
       "seo_path": "videos\\15_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "f8VmUmQk1v8",
+      "youtube_url": "https://www.youtube.com/watch?v=f8VmUmQk1v8",
       "scheduled_publish_est": "2027-02-15T15:30:00-05:00",
       "publish_at": "2027-02-15T20:30:00Z",
       "video_specs": {
@@ -3407,7 +3410,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-11-28T23:33:38.372182+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "16_02_27_short",
@@ -3420,9 +3426,9 @@
       "seo_path": "videos\\16_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "5XIOnb-PLFc",
+      "youtube_url": "https://www.youtube.com/watch?v=5XIOnb-PLFc",
       "scheduled_publish_est": "2027-02-16T15:30:00-05:00",
       "publish_at": "2027-02-16T20:30:00Z",
       "video_specs": {
@@ -3432,7 +3438,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-11-28T23:33:45.402492+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "17_02_27_short",
@@ -3445,9 +3454,9 @@
       "seo_path": "videos\\17_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "uR8GCwopNwQ",
+      "youtube_url": "https://www.youtube.com/watch?v=uR8GCwopNwQ",
       "scheduled_publish_est": "2027-02-17T15:30:00-05:00",
       "publish_at": "2027-02-17T20:30:00Z",
       "video_specs": {
@@ -3457,7 +3466,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-11-28T23:33:51.935540+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "18_02_27_short",
@@ -3470,9 +3482,9 @@
       "seo_path": "videos\\18_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "_uQkm_0dffM",
+      "youtube_url": "https://www.youtube.com/watch?v=_uQkm_0dffM",
       "scheduled_publish_est": "2027-02-18T15:30:00-05:00",
       "publish_at": "2027-02-18T20:30:00Z",
       "video_specs": {
@@ -3482,7 +3494,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-11-28T23:33:57.079421+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "19_02_27_short",
@@ -3735,6 +3750,6 @@
       "realtime_seo_score": 85
     }
   ],
-  "realtime_seo_last_sync_ist": "2026-11-28T18:07:43.435807+05:30",
+  "realtime_seo_last_sync_ist": "2026-11-28T23:33:20.444152+05:30",
   "realtime_seo_us_trends_checked": 10
 }

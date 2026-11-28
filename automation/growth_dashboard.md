@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-11-28 18:07:49 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-11-28 23:33:59 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,8 +17,8 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `11` days / **`454.5` subs/day** |
-| Videos Rendered & Verified | **`110`** (`95` uploaded/scheduled, `15` remaining) |
-| Real-Time US SEO Sync | `2026-11-28T18:07:43.435807+05:30` |
+| Videos Rendered & Verified | **`110`** (`100` uploaded/scheduled, `10` remaining) |
+| Real-Time US SEO Sync | `2026-11-28T23:33:20.444152+05:30` |
 | Topic Backlog Remaining | `1` pending out of `82` scored |
 
 ## 2. Production & Upload Queue Status
@@ -120,11 +120,11 @@
 | `11_02_27_short` | short | Why Does Ice Float? Water's Superpower Mystery! | 85/100 | 2027-02-11 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [11_02_27_short.mp4](videos/11_02_27_short/renders/11_02_27_short.mp4) |
 | `12_02_27_short` | short | The Boy Who Blamed His Little Sister: Owning Your Mistakes! | 85/100 | 2027-02-12 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [12_02_27_short.mp4](videos/12_02_27_short/renders/12_02_27_short.mp4) |
 | `13_02_27_short` | short | Why Do Fireflies Glow In The Dark? Nature's Flashlight! | 85/100 | 2027-02-13 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [13_02_27_short.mp4](videos/13_02_27_short/renders/13_02_27_short.mp4) |
-| `14_02_27_short` | short | Valentine Kindness: Making a Homemade Card for Everyone! | 85/100 | 2027-02-14 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [14_02_27_short.mp4](videos/14_02_27_short/renders/14_02_27_short.mp4) |
-| `15_02_27_short` | short | Why Do We Shiver When We're Cold? The Muscle Engine! | 85/100 | 2027-02-15 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [15_02_27_short.mp4](videos/15_02_27_short/renders/15_02_27_short.mp4) |
-| `16_02_27_short` | short | The Bear Who Wouldn't Say Please: The Key That Opens Every D | 85/100 | 2027-02-16 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [16_02_27_short.mp4](videos/16_02_27_short/renders/16_02_27_short.mp4) |
-| `17_02_27_short` | short | Why Does Milk Make Bones Strong? The Calcium Fortress! | 85/100 | 2027-02-17 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [17_02_27_short.mp4](videos/17_02_27_short/renders/17_02_27_short.mp4) |
-| `18_02_27_short` | short | The 100th Day of School: What Teamwork Can Build! | 85/100 | 2027-02-18 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [18_02_27_short.mp4](videos/18_02_27_short/renders/18_02_27_short.mp4) |
+| `14_02_27_short` | short | Valentine Kindness: Making a Homemade Card for Everyone! | 85/100 | 2027-02-14 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [14_02_27_short.mp4](videos/14_02_27_short/renders/14_02_27_short.mp4) |
+| `15_02_27_short` | short | Why Do We Shiver When We're Cold? The Muscle Engine! | 85/100 | 2027-02-15 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [15_02_27_short.mp4](videos/15_02_27_short/renders/15_02_27_short.mp4) |
+| `16_02_27_short` | short | The Bear Who Wouldn't Say Please: The Key That Opens Every D | 85/100 | 2027-02-16 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [16_02_27_short.mp4](videos/16_02_27_short/renders/16_02_27_short.mp4) |
+| `17_02_27_short` | short | Why Does Milk Make Bones Strong? The Calcium Fortress! | 85/100 | 2027-02-17 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [17_02_27_short.mp4](videos/17_02_27_short/renders/17_02_27_short.mp4) |
+| `18_02_27_short` | short | The 100th Day of School: What Teamwork Can Build! | 85/100 | 2027-02-18 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [18_02_27_short.mp4](videos/18_02_27_short/renders/18_02_27_short.mp4) |
 | `19_02_27_short` | short | Why Do Rainbows Appear After Rain? The Sun's Magic Mirror! | 85/100 | 2027-02-19 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [19_02_27_short.mp4](videos/19_02_27_short/renders/19_02_27_short.mp4) |
 | `20_02_27_short` | short | The Little Pup Who Raced Ahead: Waiting Your Turn! | 85/100 | 2027-02-20 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [20_02_27_short.mp4](videos/20_02_27_short/renders/20_02_27_short.mp4) |
 | `21_02_27_short` | short | Why Do We Dream? The Brain's Midnight Movie Theater! | 85/100 | 2027-02-21 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [21_02_27_short.mp4](videos/21_02_27_short/renders/21_02_27_short.mp4) |
