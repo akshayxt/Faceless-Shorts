@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-11-29 12:08:39 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-11-29 16:03:59 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,7 +17,7 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `10` days / **`500.0` subs/day** |
-| Videos Rendered & Verified | **`110`** (`100` uploaded/scheduled, `10` remaining) |
+| Videos Rendered & Verified | **`110`** (`101` uploaded/scheduled, `9` remaining) |
 | Real-Time US SEO Sync | `2026-11-29T12:08:32.464523+05:30` |
 | Topic Backlog Remaining | `1` pending out of `82` scored |
 
@@ -125,7 +125,7 @@
 | `16_02_27_short` | short | The Bear Who Wouldn't Say Please: The Key That Opens Every D | 85/100 | 2027-02-16 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [16_02_27_short.mp4](videos/16_02_27_short/renders/16_02_27_short.mp4) |
 | `17_02_27_short` | short | Why Does Milk Make Bones Strong? The Calcium Fortress! | 85/100 | 2027-02-17 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [17_02_27_short.mp4](videos/17_02_27_short/renders/17_02_27_short.mp4) |
 | `18_02_27_short` | short | The 100th Day of School: What Teamwork Can Build! | 85/100 | 2027-02-18 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [18_02_27_short.mp4](videos/18_02_27_short/renders/18_02_27_short.mp4) |
-| `19_02_27_short` | short | Why Do Rainbows Appear After Rain? The Sun's Magic Mirror! | 85/100 | 2027-02-19 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [19_02_27_short.mp4](videos/19_02_27_short/renders/19_02_27_short.mp4) |
+| `19_02_27_short` | short | Why Do Rainbows Appear After Rain? The Sun's Magic Mirror! | 85/100 | 2027-02-19 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [19_02_27_short.mp4](videos/19_02_27_short/renders/19_02_27_short.mp4) |
 | `20_02_27_short` | short | The Little Pup Who Raced Ahead: Waiting Your Turn! | 85/100 | 2027-02-20 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [20_02_27_short.mp4](videos/20_02_27_short/renders/20_02_27_short.mp4) |
 | `21_02_27_short` | short | Why Do We Dream? The Brain's Midnight Movie Theater! | 85/100 | 2027-02-21 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [21_02_27_short.mp4](videos/21_02_27_short/renders/21_02_27_short.mp4) |
 | `22_02_27_short` | short | Leo & The Lost Library Book: Returning What You Borrow! | 85/100 | 2027-02-22 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [22_02_27_short.mp4](videos/22_02_27_short/renders/22_02_27_short.mp4) |
