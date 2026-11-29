@@ -3566,7 +3566,7 @@
       "seo_path": "videos\\21_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
+      "status": "SCHEDULED",
       "youtube_video_id": null,
       "youtube_url": null,
       "scheduled_publish_est": "2027-02-21T15:30:00-05:00",
@@ -3578,7 +3578,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "make_com_webhook",
+      "uploaded_at_ist": "2026-11-29 19:13:58 IST",
+      "make_response": "Accepted"
     },
     {
       "id": "22_02_27_short",
@@ -3591,7 +3594,7 @@
       "seo_path": "videos\\22_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
+      "status": "SCHEDULED",
       "youtube_video_id": null,
       "youtube_url": null,
       "scheduled_publish_est": "2027-02-22T15:30:00-05:00",
@@ -3603,7 +3606,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "make_com_webhook",
+      "uploaded_at_ist": "2026-11-29 19:14:01 IST",
+      "make_response": "Accepted"
     },
     {
       "id": "23_02_27_short",
@@ -3616,7 +3622,7 @@
       "seo_path": "videos\\23_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
+      "status": "SCHEDULED",
       "youtube_video_id": null,
       "youtube_url": null,
       "scheduled_publish_est": "2027-02-23T15:30:00-05:00",
@@ -3628,7 +3634,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "make_com_webhook",
+      "uploaded_at_ist": "2026-11-29 19:14:06 IST",
+      "make_response": "Accepted"
     },
     {
       "id": "24_02_27_short",
@@ -3641,7 +3650,7 @@
       "seo_path": "videos\\24_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
+      "status": "SCHEDULED",
       "youtube_video_id": null,
       "youtube_url": null,
       "scheduled_publish_est": "2027-02-24T15:30:00-05:00",
@@ -3653,7 +3662,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "make_com_webhook",
+      "uploaded_at_ist": "2026-11-29 19:14:08 IST",
+      "make_response": "Accepted"
     },
     {
       "id": "25_02_27_short",
@@ -3666,7 +3678,7 @@
       "seo_path": "videos\\25_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
+      "status": "SCHEDULED",
       "youtube_video_id": null,
       "youtube_url": null,
       "scheduled_publish_est": "2027-02-25T15:30:00-05:00",
@@ -3678,7 +3690,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "make_com_webhook",
+      "uploaded_at_ist": "2026-11-29 19:14:11 IST",
+      "make_response": "Accepted"
     },
     {
       "id": "26_02_27_short",
@@ -3691,7 +3706,7 @@
       "seo_path": "videos\\26_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
+      "status": "SCHEDULED",
       "youtube_video_id": null,
       "youtube_url": null,
       "scheduled_publish_est": "2027-02-26T15:30:00-05:00",
@@ -3703,7 +3718,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "make_com_webhook",
+      "uploaded_at_ist": "2026-11-29 19:14:14 IST",
+      "make_response": "Accepted"
     },
     {
       "id": "27_02_27_short",
@@ -3716,7 +3734,7 @@
       "seo_path": "videos\\27_02_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
+      "status": "SCHEDULED",
       "youtube_video_id": null,
       "youtube_url": null,
       "scheduled_publish_est": "2027-02-27T15:30:00-05:00",
@@ -3728,7 +3746,10 @@
         "height": 1920
       },
       "updated_at_ist": "2026-11-25T17:10:00+05:30",
-      "realtime_seo_score": 85
+      "realtime_seo_score": 85,
+      "upload_method": "make_com_webhook",
+      "uploaded_at_ist": "2026-11-29 19:14:16 IST",
+      "make_response": "Accepted"
     },
     {
       "id": "28_02_27_short",

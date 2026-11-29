@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-11-29 19:13:50 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-11-29 19:14:16 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,7 +17,7 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `10` days / **`500.0` subs/day** |
-| Videos Rendered & Verified | **`110`** (`102` uploaded/scheduled, `8` remaining) |
+| Videos Rendered & Verified | **`110`** (`109` uploaded/scheduled, `1` remaining) |
 | Real-Time US SEO Sync | `2026-11-29T18:08:50.114332+05:30` |
 | Topic Backlog Remaining | `1` pending out of `82` scored |
 
@@ -127,13 +127,13 @@
 | `18_02_27_short` | short | The 100th Day of School: What Teamwork Can Build! | 85/100 | 2027-02-18 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [18_02_27_short.mp4](videos/18_02_27_short/renders/18_02_27_short.mp4) |
 | `19_02_27_short` | short | Why Do Rainbows Appear After Rain? The Sun's Magic Mirror! | 85/100 | 2027-02-19 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [19_02_27_short.mp4](videos/19_02_27_short/renders/19_02_27_short.mp4) |
 | `20_02_27_short` | short | The Little Pup Who Raced Ahead: Waiting Your Turn! | 85/100 | 2027-02-20 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [20_02_27_short.mp4](videos/20_02_27_short/renders/20_02_27_short.mp4) |
-| `21_02_27_short` | short | Why Do We Dream? The Brain's Midnight Movie Theater! | 85/100 | 2027-02-21 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [21_02_27_short.mp4](videos/21_02_27_short/renders/21_02_27_short.mp4) |
-| `22_02_27_short` | short | Leo & The Lost Library Book: Returning What You Borrow! | 85/100 | 2027-02-22 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [22_02_27_short.mp4](videos/22_02_27_short/renders/22_02_27_short.mp4) |
-| `23_02_27_short` | short | Why Is Poop Brown? The Digestion Journey! | 85/100 | 2027-02-23 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [23_02_27_short.mp4](videos/23_02_27_short/renders/23_02_27_short.mp4) |
-| `24_02_27_short` | short | The Greedy Frog Who Wanted All The Flies: Being Satisfied! | 85/100 | 2027-02-24 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [24_02_27_short.mp4](videos/24_02_27_short/renders/24_02_27_short.mp4) |
-| `25_02_27_short` | short | Why Do We Sneeze? The 100 MPH Nose Cleaner! | 85/100 | 2027-02-25 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [25_02_27_short.mp4](videos/25_02_27_short/renders/25_02_27_short.mp4) |
-| `26_02_27_short` | short | The Bunny Who Never Shared His Crayons: The Colorful Masterp | 85/100 | 2027-02-26 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [26_02_27_short.mp4](videos/26_02_27_short/renders/26_02_27_short.mp4) |
-| `27_02_27_short` | short | Why Do We Sweat? Your Built-In Air Conditioner! | 85/100 | 2027-02-27 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [27_02_27_short.mp4](videos/27_02_27_short/renders/27_02_27_short.mp4) |
+| `21_02_27_short` | short | Why Do We Dream? The Brain's Midnight Movie Theater! | 85/100 | 2027-02-21 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [21_02_27_short.mp4](videos/21_02_27_short/renders/21_02_27_short.mp4) |
+| `22_02_27_short` | short | Leo & The Lost Library Book: Returning What You Borrow! | 85/100 | 2027-02-22 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [22_02_27_short.mp4](videos/22_02_27_short/renders/22_02_27_short.mp4) |
+| `23_02_27_short` | short | Why Is Poop Brown? The Digestion Journey! | 85/100 | 2027-02-23 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [23_02_27_short.mp4](videos/23_02_27_short/renders/23_02_27_short.mp4) |
+| `24_02_27_short` | short | The Greedy Frog Who Wanted All The Flies: Being Satisfied! | 85/100 | 2027-02-24 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [24_02_27_short.mp4](videos/24_02_27_short/renders/24_02_27_short.mp4) |
+| `25_02_27_short` | short | Why Do We Sneeze? The 100 MPH Nose Cleaner! | 85/100 | 2027-02-25 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [25_02_27_short.mp4](videos/25_02_27_short/renders/25_02_27_short.mp4) |
+| `26_02_27_short` | short | The Bunny Who Never Shared His Crayons: The Colorful Masterp | 85/100 | 2027-02-26 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [26_02_27_short.mp4](videos/26_02_27_short/renders/26_02_27_short.mp4) |
+| `27_02_27_short` | short | Why Do We Sweat? Your Built-In Air Conditioner! | 85/100 | 2027-02-27 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [27_02_27_short.mp4](videos/27_02_27_short/renders/27_02_27_short.mp4) |
 | `28_02_27_short` | short | Leo's Morning Routine Victory: Five Minutes Ahead of Time! | 85/100 | 2027-02-28 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [28_02_27_short.mp4](videos/28_02_27_short/renders/28_02_27_short.mp4) |
 
 ### Publishing Status Note
