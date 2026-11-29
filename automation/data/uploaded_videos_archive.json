@@ -1,6 +1,6 @@
 {
-  "last_updated_ist": "2026-11-29 19:14:16 IST",
-  "total_archived": 109,
+  "last_updated_ist": "2026-11-29 19:15:21 IST",
+  "total_archived": 110,
   "videos": [
     {
       "id": "day01_short",
@@ -1093,6 +1093,16 @@
       "publish_date": "2027-02-27T20:30:00Z",
       "format": "short",
       "archived_at_ist": "2026-11-29 19:14:16 IST"
+    },
+    {
+      "id": "28_02_27_short",
+      "file_name": "videos\\28_02_27_short\\renders\\28_02_27_short.mp4",
+      "title": "Leo's Morning Routine Victory: Five Minutes Ahead of Time!",
+      "youtube_video_id": null,
+      "uploaded_date": "2026-11-29 19:15:21 IST",
+      "publish_date": "2027-02-28T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-11-29 19:15:21 IST"
     }
   ]
 }

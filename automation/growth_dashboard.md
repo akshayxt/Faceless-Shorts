@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-11-29 19:14:16 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-11-29 19:15:21 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,7 +17,7 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `10` days / **`500.0` subs/day** |
-| Videos Rendered & Verified | **`110`** (`109` uploaded/scheduled, `1` remaining) |
+| Videos Rendered & Verified | **`110`** (`110` uploaded/scheduled, `0` remaining) |
 | Real-Time US SEO Sync | `2026-11-29T18:08:50.114332+05:30` |
 | Topic Backlog Remaining | `1` pending out of `82` scored |
 
@@ -134,7 +134,7 @@
 | `25_02_27_short` | short | Why Do We Sneeze? The 100 MPH Nose Cleaner! | 85/100 | 2027-02-25 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [25_02_27_short.mp4](videos/25_02_27_short/renders/25_02_27_short.mp4) |
 | `26_02_27_short` | short | The Bunny Who Never Shared His Crayons: The Colorful Masterp | 85/100 | 2027-02-26 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [26_02_27_short.mp4](videos/26_02_27_short/renders/26_02_27_short.mp4) |
 | `27_02_27_short` | short | Why Do We Sweat? Your Built-In Air Conditioner! | 85/100 | 2027-02-27 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [27_02_27_short.mp4](videos/27_02_27_short/renders/27_02_27_short.mp4) |
-| `28_02_27_short` | short | Leo's Morning Routine Victory: Five Minutes Ahead of Time! | 85/100 | 2027-02-28 15:30:00 EST | 1080x1920, 38.0s | `READY_FOR_UPLOAD` | [28_02_27_short.mp4](videos/28_02_27_short/renders/28_02_27_short.mp4) |
+| `28_02_27_short` | short | Leo's Morning Routine Victory: Five Minutes Ahead of Time! | 85/100 | 2027-02-28 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [28_02_27_short.mp4](videos/28_02_27_short/renders/28_02_27_short.mp4) |
 
 ### Publishing Status Note
 - Automated unattended publishing runs via [`youtube_direct_upload.py`](file:///G:/Faceless-Shorts/automation/youtube_direct_upload.py) once Google OAuth credentials (`client_secrets.json`) are placed in `G:/Faceless-Shorts/automation/creds/`, **or** by opening a fresh chat session where `zapier_zapier` MCP tools are loaded and triggering upload from `upload_queue.json`.
