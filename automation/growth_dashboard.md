@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-11-30 00:09:11 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-11-30 05:33:23 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -18,7 +18,7 @@
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `9` days / **`555.6` subs/day** |
 | Videos Rendered & Verified | **`110`** (`110` uploaded/scheduled, `0` remaining) |
-| Real-Time US SEO Sync | `2026-11-30T00:09:06.634913+05:30` |
+| Real-Time US SEO Sync | `2026-11-30T05:33:18.628893+05:30` |
 | Topic Backlog Remaining | `1` pending out of `82` scored |
 
 ## 2. Production & Upload Queue Status
@@ -44,7 +44,7 @@
 | `day16_short` | short | Why You Hear ZERO Sound Inside Outer Space! | 66/100 | 2026-11-26 15:30:00 EST | 1080x1920, 31.86s | `UPLOADED` | [day16_short.mp4](videos/day16_short/renders/day16_short.mp4) |
 | `day17_short` | short | Tablet 100% Charged vs Leo's Brain Battery at 5%! | 80/100 | 2026-11-27 15:30:00 EST | 1080x1920, 38.03s | `UPLOADED` | [day17_short.mp4](videos/day17_short/renders/day17_short.mp4) |
 | `day18_short` | short | 60,000 Miles of Blood Pipes Hidden Inside 1 Kid! | 80/100 | 2026-11-28 15:30:00 EST | 1080x1920, 43.27s | `UPLOADED` | [day18_short.mp4](videos/day18_short/renders/day18_short.mp4) |
-| `day19_short` | short | Why Penguin Feet Never Freeze on -40° Ice! | 80/100 | 2026-11-29 15:30:00 EST | 1080x1920, 36.37s | `SCHEDULED` | [day19_short.mp4](videos/day19_short/renders/day19_short.mp4) |
+| `day19_short` | short | Why Penguin Feet Never Freeze on -40° Ice! | 80/100 | 2026-11-29 15:30:00 EST | 1080x1920, 36.37s | `UPLOADED` | [day19_short.mp4](videos/day19_short/renders/day19_short.mp4) |
 | `day20_short` | short | Digestive Acid in Stomach! | 94/100 | 2026-11-30 15:30:00 EST | 1080x1920, 37.43s | `SCHEDULED` | [day20_short.mp4](videos/day20_short/renders/day20_short.mp4) |
 | `day21_short` | short | How Honeybees Dance to Share Secret GPS Maps! | 52/100 | 2026-12-01 15:30:00 EST | 1080x1920, 36.33s | `SCHEDULED` | [day21_short.mp4](videos/day21_short/renders/day21_short.mp4) |
 | `day22_short` | short | Are Bats Actually Blind Like Movies Claim? | 84/100 | 2026-12-02 15:30:00 EST | 1080x1920, 34.03s | `SCHEDULED` | [day22_short.mp4](videos/day22_short/renders/day22_short.mp4) |

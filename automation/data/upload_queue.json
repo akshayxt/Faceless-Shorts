@@ -719,7 +719,7 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\day19_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "SCHEDULED",
+      "status": "UPLOADED",
       "youtube_video_id": "7Dd7W34Bbrg",
       "youtube_url": "https://www.youtube.com/watch?v=7Dd7W34Bbrg",
       "video_specs": {
@@ -3780,6 +3780,6 @@
       "make_response": "Accepted"
     }
   ],
-  "realtime_seo_last_sync_ist": "2026-11-30T00:09:06.634913+05:30",
+  "realtime_seo_last_sync_ist": "2026-11-30T05:33:18.628893+05:30",
   "realtime_seo_us_trends_checked": 10
 }
