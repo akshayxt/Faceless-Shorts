@@ -2,13 +2,13 @@
   "enabled": true,
   "interval_minutes": 5,
   "last_sync_ist": "2026-12-01 23:00:41 IST",
-  "total_messages_recorded": 1141,
+  "total_messages_recorded": 1143,
   "groups_tracked": {
     "-1001997761568": {
       "id": -1001997761568,
       "title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
       "file": "𝐓𝐄𝐀𝐌冬𝗫𝗧_1001997761568.json",
-      "last_message_at": "2026-12-01 23:09:09 IST",
+      "last_message_at": "2026-12-02 16:08:46 IST",
       "message_count": 1007
     },
     "-1003968526041": {
