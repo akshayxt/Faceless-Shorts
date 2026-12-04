@@ -1,0 +1,61 @@
+{
+ "duration": 43.483,
+ "voice": "am_puck",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Look up! Sunlight looks bright white, so why is the sky painted blue?",
+   "start": 0.35,
+   "end": 4.35
+  },
+  {
+   "i": 1,
+   "text": "Secret clue: white sunlight actually hides all seven colors of the rainbow!",
+   "start": 4.6,
+   "end": 9.676
+  },
+  {
+   "i": 2,
+   "text": "Red waves glide in long, lazy stretches, while blue waves hop in short zigs!",
+   "start": 9.926,
+   "end": 14.994
+  },
+  {
+   "i": 3,
+   "text": "When sunlight hits Earth's air, millions of tiny gas molecules wait like bumpers!",
+   "start": 15.244,
+   "end": 20.49
+  },
+  {
+   "i": 4,
+   "text": "Long red and yellow waves cruise right past them toward the ground!",
+   "start": 20.74,
+   "end": 24.449
+  },
+  {
+   "i": 5,
+   "text": "But bouncy short blue waves crash into the air and scatter everywhere!",
+   "start": 24.699,
+   "end": 28.719
+  },
+  {
+   "i": 6,
+   "text": "This cosmic pinball bounce is a super science trick called Rayleigh scattering!",
+   "start": 28.969,
+   "end": 33.348
+  },
+  {
+   "i": 7,
+   "text": "That's why looking anywhere overhead fills your eyes with scattered blue light!",
+   "start": 33.598,
+   "end": 37.764
+  },
+  {
+   "i": 8,
+   "text": "Stay wonder-struck and subscribe to BabyBeats Rhymo for daily science!",
+   "start": 38.014,
+   "end": 42.383
+  }
+ ]
+}

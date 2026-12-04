@@ -1,0 +1,115 @@
+{
+  "topic_id": "10_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Ruby's Messy Backpack Rescue: A Place for Everything!",
+      "chars": 53,
+      "score": 66,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Ruby's Messy Backpack Rescue: A Place...\" - check the subject survives"
+        ],
+        [
+          "vague",
+          "everything - swap for a number, a name or a date"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Ruby's Messy Backpack Rescue: A Place for Everything!",
+  "selected_title_lint": {
+    "title": "Ruby's Messy Backpack Rescue: A Place for Everything!",
+    "chars": 53,
+    "score": 66,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Ruby's Messy Backpack Rescue: A Place...\" - check the subject survives"
+      ],
+      [
+        "vague",
+        "everything - swap for a number, a name or a date"
+      ],
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ]
+    ],
+    "good": [
+      "53 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  "thumb_text": "TIDY HERO TIME!",
+  "hook_lint": {
+    "hook": "Ruby dumped her crumpled backpack looking for her golden paintbrush—out tumbled old apple cores and tangled glue!",
+    "properties": {
+      "SPECIFICITY": 34,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 24,
+      "BREVITY": 100
+    },
+    "verdict": 34,
+    "band": "WEAK",
+    "formula": "Unclassified",
+    "matched": 0
+  },
+  "primary_keyword": "staying organized moral story for kids",
+  "supporting_keywords": [
+    "cleaning up responsibility story",
+    "organized backpack kids habit",
+    "tidy room cartoon"
+  ],
+  "target_search_queries": [
+    "staying organized moral story for kids",
+    "cleaning up responsibility story",
+    "organized backpack kids habit",
+    "tidy room cartoon"
+  ],
+  "realtime_seo": {
+    "mode": "local_curated",
+    "fetched_at_ist": null,
+    "live_yt_suggest_queries": [],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": []
+  },
+  "description": "Ruby's Messy Backpack Rescue: A Place for Everything! — Ruby dumped her crumpled backpack looking for her golden paintbrush—out tumbled old apple cores and tangled glue!\nKids science answer for \"staying organized moral story for kids\" with fun 2D animation by BabyBeats Rhymo!\n\nPutting tools and toys back in their home spot saves frustration later and keeps your best treasures safe and ready for action.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "tags": [
+    "staying organized moral story for kids",
+    "cleaning up responsibility story",
+    "organized backpack kids habit",
+    "tidy room cartoon",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids",
+    "youtube shorts",
+    "shorts"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}

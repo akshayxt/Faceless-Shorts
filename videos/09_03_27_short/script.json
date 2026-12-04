@@ -1,0 +1,52 @@
+{
+  "title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
+  "thumb_text": "ONION TEAR GAS?!",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "music": "bed",
+  "lead": 0.35,
+  "gap": 0.25,
+  "outro": 0.85,
+  "sources": [
+    "https://kidshealth.org",
+    "https://www.zerotothree.org"
+  ],
+  "lines": [
+    {
+      "text": "SNIFFLE! You were not even sad, so why are tears pouring while chopping dinner?",
+      "caps": "*SNIFFLE! Why are tears *POURING | while chopping *DINNER?"
+    },
+    {
+      "text": "Believe it or not, that round purple onion is defending itself like a tiny ninja!",
+      "caps": "That purple onion defends *ITSELF | like a tiny *NINJA!"
+    },
+    {
+      "text": "Underground, hungry bugs love nibbling crunchy bulbs, so onions built a trap!",
+      "caps": "Hungry bugs nibble *BULBS, | so onions built a *TRAP!"
+    },
+    {
+      "text": "Inside onion skin sit millions of tiny sealed bubbles filled with sulfur potions!",
+      "caps": "Inside sit sealed *BUBBLES | filled with *SULFUR | *POTIONS!"
+    },
+    {
+      "text": "The moment a kitchen knife slices through, those sealed bubbles burst open!",
+      "caps": "When a knife *SLICES, | those bubbles *BURST | *OPEN!"
+    },
+    {
+      "text": "Two chemicals mix into an invisible floating mist that rises straight up!",
+      "caps": "Chemicals mix into *INVISIBLE | mist rising *STRAIGHT | *UP!"
+    },
+    {
+      "text": "When that stingy mist touches your watery eyes, alarms shout: Wash it out fast!",
+      "caps": "Eye alarms *SHOUT: | Wash that sting *OUT | *FAST!"
+    },
+    {
+      "text": "Pro kitchen tip: chill onions in the fridge first to slow down the ninja gas!",
+      "caps": "Pro tip: *CHILL | onions to slow the *NINJA | *GAS!"
+    },
+    {
+      "text": "Slice smarter with science and subscribe to BabyBeats Rhymo!",
+      "caps": "Slice smarter with *SCIENCE | and *SUBSCRIBE to | *BABYBEATS *RHYMO!"
+    }
+  ]
+}

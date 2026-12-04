@@ -1,0 +1,61 @@
+{
+ "duration": 46.434,
+ "voice": "am_puck",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "FLASH! Lightning streaks across the storm cloud, then silent seconds tick by...",
+   "start": 0.35,
+   "end": 5.278
+  },
+  {
+   "i": 1,
+   "text": "One, two, three—KABOOM! Why did the loud thunder arrive late to the party?",
+   "start": 5.528,
+   "end": 10.289
+  },
+  {
+   "i": 2,
+   "text": "Twist ending: lightning and thunder actually happen at the EXACT same moment!",
+   "start": 10.539,
+   "end": 15.418
+  },
+  {
+   "i": 3,
+   "text": "Inside storm clouds, static electricity zaps air hotter than the surface of the sun!",
+   "start": 15.668,
+   "end": 21.077
+  },
+  {
+   "i": 4,
+   "text": "That super-heated air pops open explosively, creating thunder sound waves!",
+   "start": 21.327,
+   "end": 26.078
+  },
+  {
+   "i": 5,
+   "text": "Now watch the race! Light beams zoom around Earth seven times in one second!",
+   "start": 26.328,
+   "end": 31.225
+  },
+  {
+   "i": 6,
+   "text": "Sound waves stroll much slower—about one mile every five full seconds!",
+   "start": 31.475,
+   "end": 36.263
+  },
+  {
+   "i": 7,
+   "text": "Count seconds from flash to boom, divide by five, and you know the storm's miles!",
+   "start": 36.513,
+   "end": 41.597
+  },
+  {
+   "i": 8,
+   "text": "Explore weather wonders and subscribe to BabyBeats Rhymo!",
+   "start": 41.847,
+   "end": 45.334
+  }
+ ]
+}

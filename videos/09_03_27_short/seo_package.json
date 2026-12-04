@@ -1,0 +1,133 @@
+{
+  "topic_id": "09_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
+      "chars": 50,
+      "score": 62,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Why Do Onions Make You Cry? The Ninja...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ],
+        [
+          "duplicate",
+          "thumbnail repeats the title on gas - the thumbnail should say what the title does not"
+        ]
+      ]
+    },
+    {
+      "title": "Why Do Onions Make You Cry? The Ninja Gas Defense! #Shorts",
+      "chars": 58,
+      "score": 62,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Why Do Onions Make You Cry? The Ninja...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ],
+        [
+          "duplicate",
+          "thumbnail repeats the title on gas - the thumbnail should say what the title does not"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
+  "selected_title_lint": {
+    "title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
+    "chars": 50,
+    "score": 62,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Why Do Onions Make You Cry? The Ninja...\" - check the subject survives"
+      ],
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ],
+      [
+        "duplicate",
+        "thumbnail repeats the title on gas - the thumbnail should say what the title does not"
+      ]
+    ],
+    "good": [
+      "50 characters, inside the 60-character desktop cut"
+    ]
+  },
+  "thumb_text": "ONION TEAR GAS?!",
+  "hook_lint": {
+    "hook": "Chomp! Onions sit peacefully on the counter, so why do they launch an invisible tear attack the second you slice them?!",
+    "properties": {
+      "SPECIFICITY": 35,
+      "ADDRESS": 46,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "Unclassified",
+    "matched": 0
+  },
+  "primary_keyword": "why do onions make us cry kids science",
+  "supporting_keywords": [
+    "onion chemistry cartoon",
+    "kitchen science facts kids",
+    "why cutting onions hurts eyes"
+  ],
+  "target_search_queries": [
+    "why do onions make us cry kids science",
+    "onion chemistry cartoon",
+    "kitchen science facts kids",
+    "why cutting onions hurts eyes"
+  ],
+  "realtime_seo": {
+    "mode": "local_curated",
+    "fetched_at_ist": null,
+    "live_yt_suggest_queries": [],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": []
+  },
+  "description": "Why Do Onions Make You Cry? The Ninja Gas Defense! — Chomp! Onions sit peacefully on the counter, so why do they launch an invisible tear attack the second you slice them?!\nKids science answer for \"why do onions make us cry kids science\" with fun 2D animation by BabyBeats Rhymo!\n\nSlicing an onion breaks tiny cells that mix enzymes into an invisible vapor; when it hits your eyes, tear glands wash the sting away.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "tags": [
+    "why do onions make us cry kids science",
+    "onion chemistry cartoon",
+    "kitchen science facts kids",
+    "why cutting onions hurts eyes",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids",
+    "youtube shorts",
+    "shorts"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}

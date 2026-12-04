@@ -1,0 +1,130 @@
+{
+  "topic_id": "01_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Why Is the Sky Blue? Sunlight's Secret Color Trick!",
+      "chars": 51,
+      "score": 34,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Why Is the Sky Blue? Sunlight's Secret...\" - check the subject survives"
+        ],
+        [
+          "vague",
+          "secret - swap for a number, a name or a date"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ],
+        [
+          "front-load",
+          "the first three words are all filler - move the subject forward"
+        ],
+        [
+          "duplicate",
+          "thumbnail repeats the title on blue, sky - the thumbnail should say what the title does not"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Why Is the Sky Blue? Sunlight's Secret Color Trick!",
+  "selected_title_lint": {
+    "title": "Why Is the Sky Blue? Sunlight's Secret Color Trick!",
+    "chars": 51,
+    "score": 34,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Why Is the Sky Blue? Sunlight's Secret...\" - check the subject survives"
+      ],
+      [
+        "vague",
+        "secret - swap for a number, a name or a date"
+      ],
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ],
+      [
+        "front-load",
+        "the first three words are all filler - move the subject forward"
+      ],
+      [
+        "duplicate",
+        "thumbnail repeats the title on blue, sky - the thumbnail should say what the title does not"
+      ]
+    ],
+    "good": [
+      "51 characters, inside the 60-character desktop cut"
+    ]
+  },
+  "thumb_text": "WHY IS SKY BLUE?!",
+  "hook_lint": {
+    "hook": "The sun looks yellow and glowing white, so why did it paint the whole sky bright blue?!",
+    "properties": {
+      "SPECIFICITY": 29,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 35,
+    "band": "WEAK",
+    "formula": "Unclassified",
+    "matched": 0
+  },
+  "primary_keyword": "why is the sky blue kids science cartoon",
+  "supporting_keywords": [
+    "rayleigh scattering kids",
+    "sunlight colors prism children",
+    "sky color science facts"
+  ],
+  "target_search_queries": [
+    "why is the sky blue kids science cartoon",
+    "rayleigh scattering kids",
+    "sunlight colors prism children",
+    "sky color science facts"
+  ],
+  "realtime_seo": {
+    "mode": "local_curated",
+    "fetched_at_ist": null,
+    "live_yt_suggest_queries": [],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": []
+  },
+  "description": "Why Is the Sky Blue? Sunlight's Secret Color Trick! — The sun looks yellow and glowing white, so why did it paint the whole sky bright blue?!\nKids science answer for \"why is the sky blue kids science cartoon\" with fun 2D animation by BabyBeats Rhymo!\n\nSunlight carries every rainbow color, and tiny air molecules bounce short blue light waves across the entire sky more than any other color.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "tags": [
+    "why is the sky blue kids science cartoon",
+    "rayleigh scattering kids",
+    "sunlight colors prism children",
+    "sky color science facts",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids",
+    "youtube shorts",
+    "shorts"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}

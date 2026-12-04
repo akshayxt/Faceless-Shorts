@@ -17,10 +17,11 @@
 ### Production & Upload Status (as of 2026-12-04)
 - **Batch 1–2 (Jan 01 – Feb 28, 2027 · Days 1–110):** **110 / 110 COMPLETE**
   - `20` Uploaded & Public · `90` Scheduled on YouTube · `0` Remaining
-- **Batch 3 (March 01 – March 31, 2027 · Days 111–141):** **IN PROGRESS**
+- **Batch 3 (March 01 – March 31, 2027 · Days 111–141):** **10 / 31 RENDERED & QUEUED (Paused at Day 120)**
   - Script `automation/generate_march_story_videos.py` authored with 31 unique stories (`01_03_27` to `31_03_27`).
-  - Rendering `01_03_27_short` through `31_03_27_short` (`01–09` complete, `10_03_27_short` currently rendering, `22` remaining).
-  - Once rendering finishes, commit & push the new `videos/*_03_27_short/` directories + updated queue/dashboards so Make.com & Cloud Autopilot can serve them via GitHub CDN.
+  - `01_03_27_short` through `10_03_27_short` (`10` videos) are rendered, `ffprobe`-verified (`1080x1920`), queued as `READY_FOR_UPLOAD` in `automation/data/upload_queue.json`, and pushed to `origin/main`.
+  - Remaining `21` March videos (`11_03_27` to `31_03_27`, marked `pending` in `automation/data/30day_topic_queue.json`) can be rendered anytime by running:
+    `C:\Users\Admin\.faceless-shorts\venv\Scripts\python.exe automation\generate_march_story_videos.py --start 11 --end 31`
 
 ---
 

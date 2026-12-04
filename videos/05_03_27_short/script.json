@@ -1,0 +1,52 @@
+{
+  "title": "Why Does Lightning Flash Before Thunder Booms?",
+  "thumb_text": "LIGHTNING VS THUNDER!",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "music": "bed",
+  "lead": 0.35,
+  "gap": 0.25,
+  "outro": 0.85,
+  "sources": [
+    "https://kidshealth.org",
+    "https://www.zerotothree.org"
+  ],
+  "lines": [
+    {
+      "text": "FLASH! Lightning streaks across the storm cloud, then silent seconds tick by...",
+      "caps": "*FLASH! Lightning streaks | across the cloud, then *SILENCE..."
+    },
+    {
+      "text": "One, two, three—KABOOM! Why did the loud thunder arrive late to the party?",
+      "caps": "One, two, *KABOOM! | Why did thunder arrive *LATE?"
+    },
+    {
+      "text": "Twist ending: lightning and thunder actually happen at the EXACT same moment!",
+      "caps": "Truth: they happen at the *EXACT | same *MOMENT!"
+    },
+    {
+      "text": "Inside storm clouds, static electricity zaps air hotter than the surface of the sun!",
+      "caps": "Electricity *ZAPS air | hotter than the *SUN!"
+    },
+    {
+      "text": "That super-heated air pops open explosively, creating thunder sound waves!",
+      "caps": "Super-heated air *POPS, | creating *THUNDER | sound *WAVES!"
+    },
+    {
+      "text": "Now watch the race! Light beams zoom around Earth seven times in one second!",
+      "caps": "Light zooms around *EARTH | seven times in *ONE* | *SECOND!"
+    },
+    {
+      "text": "Sound waves stroll much slower—about one mile every five full seconds!",
+      "caps": "Sound waves *STROLL | one mile every *FIVE | *SECONDS!"
+    },
+    {
+      "text": "Count seconds from flash to boom, divide by five, and you know the storm's miles!",
+      "caps": "Count seconds, divide by *FIVE, | and measure the *STORM!"
+    },
+    {
+      "text": "Explore weather wonders and subscribe to BabyBeats Rhymo!",
+      "caps": "Explore *WEATHER | wonders and *SUBSCRIBE to | *BABYBEATS *RHYMO!"
+    }
+  ]
+}

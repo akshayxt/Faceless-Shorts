@@ -1,0 +1,122 @@
+{
+  "topic_id": "08_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Toby the Elephant Who Listened to Tiny Voices!",
+      "chars": 46,
+      "score": 80,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Toby the Elephant Who Listened to Tiny...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Toby the Elephant Who Listened to Tiny Voices! #Shorts",
+      "chars": 54,
+      "score": 80,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Toby the Elephant Who Listened to Tiny...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Toby the Elephant Who Listened to Tiny Voices!",
+  "selected_title_lint": {
+    "title": "Toby the Elephant Who Listened to Tiny Voices!",
+    "chars": 46,
+    "score": 80,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Toby the Elephant Who Listened to Tiny...\" - check the subject survives"
+      ],
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ]
+    ],
+    "good": [
+      "46 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  "thumb_text": "EVERY VOICE MATTERS!",
+  "hook_lint": {
+    "hook": "Giant Toby laughed when tiny Pip the ant shouted warning about the shaky bridge! Should he have listened?",
+    "properties": {
+      "SPECIFICITY": 52,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 42,
+      "BREVITY": 100
+    },
+    "verdict": 38,
+    "band": "WEAK",
+    "formula": "The Question",
+    "matched": 1
+  },
+  "primary_keyword": "respecting everyone moral story kids",
+  "supporting_keywords": [
+    "being kind to smaller kids",
+    "elephant and ant story",
+    "listening to others lesson"
+  ],
+  "target_search_queries": [
+    "respecting everyone moral story kids",
+    "being kind to smaller kids",
+    "elephant and ant story",
+    "listening to others lesson"
+  ],
+  "realtime_seo": {
+    "mode": "local_curated",
+    "fetched_at_ist": null,
+    "live_yt_suggest_queries": [],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": []
+  },
+  "description": "Toby the Elephant Who Listened to Tiny Voices! — Giant Toby laughed when tiny Pip the ant shouted warning about the shaky bridge! Should he have listened?\nKids science answer for \"respecting everyone moral story kids\" with fun 2D animation by BabyBeats Rhymo!\n\nGreat ideas and life-saving help can come from the smallest person in the room when we slow down and truly listen.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "tags": [
+    "respecting everyone moral story kids",
+    "being kind to smaller kids",
+    "elephant and ant story",
+    "listening to others lesson",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids",
+    "youtube shorts",
+    "shorts"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}

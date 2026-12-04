@@ -1,0 +1,108 @@
+{
+  "topic_id": "07_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Why Do Owls Spin Their Heads Almost All the Way Around?",
+      "chars": 55,
+      "score": 84,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Why Do Owls Spin Their Heads Almost All...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Why Do Owls Spin Their Heads Almost All the Way Around?",
+  "selected_title_lint": {
+    "title": "Why Do Owls Spin Their Heads Almost All the Way Around?",
+    "chars": 55,
+    "score": 84,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Why Do Owls Spin Their Heads Almost All...\" - check the subject survives"
+      ],
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ]
+    ],
+    "good": [
+      "55 characters, inside the 60-character desktop cut",
+      "open question in the title",
+      "thumbnail and title carry different words"
+    ]
+  },
+  "thumb_text": "270-DEGREE OWL NECK!",
+  "hook_lint": {
+    "hook": "CRUNCH! Did that owl just twist its head backward like a spinning top?! How does it not hurt its neck?!",
+    "properties": {
+      "SPECIFICITY": 36,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "Unclassified",
+    "matched": 0
+  },
+  "primary_keyword": "why owls turn heads 270 degrees kids",
+  "supporting_keywords": [
+    "owl eyes tube shaped facts",
+    "night hunter bird science",
+    "animal superpowers cartoon"
+  ],
+  "target_search_queries": [
+    "why owls turn heads 270 degrees kids",
+    "owl eyes tube shaped facts",
+    "night hunter bird science",
+    "animal superpowers cartoon"
+  ],
+  "realtime_seo": {
+    "mode": "local_curated",
+    "fetched_at_ist": null,
+    "live_yt_suggest_queries": [],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": []
+  },
+  "description": "Why Do Owls Spin Their Heads Almost All the Way Around? — CRUNCH! Did that owl just twist its head backward like a spinning top?! How does it not hurt its neck?!\nKids science answer for \"why owls turn heads 270 degrees kids\" with fun 2D animation by BabyBeats Rhymo!\n\nOwls cannot roll their giant tube-shaped eyeballs sideways, so 14 extra neck bones let them swivel their heads 270 degrees smoothly.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "tags": [
+    "why owls turn heads 270 degrees kids",
+    "owl eyes tube shaped facts",
+    "night hunter bird science",
+    "animal superpowers cartoon",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids",
+    "youtube shorts",
+    "shorts"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}

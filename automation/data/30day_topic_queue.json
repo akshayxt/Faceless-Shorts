@@ -3265,6 +3265,998 @@
           "caps": "*STAY FRESH and *SUBSCRIBE | to *BABYBEATS Rhymo | for daily science *FUN!"
         }
       ]
+    },
+    {
+      "id": "01_03_27",
+      "day": 111,
+      "category": "science-curiosity",
+      "title": "Why Is the Sky Blue? Sunlight's Secret Color Trick!",
+      "thumb_text": "WHY IS SKY BLUE?!",
+      "primary_keyword": "why is the sky blue kids science cartoon",
+      "supporting_keywords": [
+        "rayleigh scattering kids",
+        "sunlight colors prism children",
+        "sky color science facts"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Sunlight carries every rainbow color, and tiny air molecules bounce short blue light waves across the entire sky more than any other color.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "The sun looks yellow and glowing white, so why did it paint the whole sky bright blue?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "02_03_27",
+      "day": 112,
+      "category": "moral-story",
+      "title": "Milo the Squirrel Who Gave Up Too Fast: One More Try!",
+      "thumb_text": "NEVER GIVE UP!",
+      "primary_keyword": "never give up moral story for kids",
+      "supporting_keywords": [
+        "perseverance story children",
+        "growth mindset cartoon kids",
+        "trying again story"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Mistakes and tumbles are practice rounds; every time you adjust your plan and try once more, your brain builds stronger skills.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Milo fell off his balance beam three times and threw his helmet in the grass! What changed on try number four?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "03_03_27",
+      "day": 113,
+      "category": "science-curiosity",
+      "title": "How Do Honeybees Make Sweet Honey? Bubble Magic!",
+      "thumb_text": "HOW BEES MAKE HONEY?!",
+      "primary_keyword": "how bees make honey kids science cartoon",
+      "supporting_keywords": [
+        "honeybee nectar fanning wings",
+        "bee hive science children",
+        "pollinators facts kids"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Worker bees sip flower nectar into a special honey stomach, pass it mouth-to-mouth, and fan it with buzzing wings until thick golden honey forms.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Bees do not find honey inside flowers! They run a miniature flying candy factory inside the hive!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "04_03_27",
+      "day": 114,
+      "category": "moral-story",
+      "title": "Nora's Secret Apology Note: Fixing Hurt Feelings!",
+      "thumb_text": "SORRY IS STRONG!",
+      "primary_keyword": "saying sorry moral story for children",
+      "supporting_keywords": [
+        "apology and forgiveness kids",
+        "fixing mistakes cartoon story",
+        "empathy friendship children"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Admitting a mistake and saying a sincere sorry takes real courage; owning up heals hurt feelings and makes friendships stronger.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Nora accidentally knocked over Maya's giant block castle and ran away hiding! How did a paper heart fix everything?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "05_03_27",
+      "day": 115,
+      "category": "science-curiosity",
+      "title": "Why Does Lightning Flash Before Thunder Booms?",
+      "thumb_text": "LIGHTNING VS THUNDER!",
+      "primary_keyword": "lightning and thunder science for kids",
+      "supporting_keywords": [
+        "speed of light vs sound",
+        "thunderstorm facts children",
+        "counting seconds lightning"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Lightning and thunder happen at the same instant, but light races almost a million times faster than sound waves through air.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "ZAP! You see bright lightning right away, then WAIT three seconds before BOOM! Why does sound arrive late?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "06_03_27",
+      "day": 116,
+      "category": "moral-story",
+      "title": "Barnaby Bear's Waiting Game: Why Patience Tastes Sweet!",
+      "thumb_text": "GOOD THINGS WAIT!",
+      "primary_keyword": "patience moral story for kids cartoon",
+      "supporting_keywords": [
+        "waiting patiently story children",
+        "marshmallow patience lesson",
+        "impulse control kids"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Rushing often spoils the fun; waiting calmly and giving things the right time brings bigger, better rewards.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Barnaby couldn't wait five minutes for his strawberry pie to cool—ouch, or wait for the surprise double scoop?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "07_03_27",
+      "day": 117,
+      "category": "science-curiosity",
+      "title": "Why Do Owls Spin Their Heads Almost All the Way Around?",
+      "thumb_text": "270-DEGREE OWL NECK!",
+      "primary_keyword": "why owls turn heads 270 degrees kids",
+      "supporting_keywords": [
+        "owl eyes tube shaped facts",
+        "night hunter bird science",
+        "animal superpowers cartoon"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Owls cannot roll their giant tube-shaped eyeballs sideways, so 14 extra neck bones let them swivel their heads 270 degrees smoothly.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "CRUNCH! Did that owl just twist its head backward like a spinning top?! How does it not hurt its neck?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "08_03_27",
+      "day": 118,
+      "category": "moral-story",
+      "title": "Toby the Elephant Who Listened to Tiny Voices!",
+      "thumb_text": "EVERY VOICE MATTERS!",
+      "primary_keyword": "respecting everyone moral story kids",
+      "supporting_keywords": [
+        "being kind to smaller kids",
+        "elephant and ant story",
+        "listening to others lesson"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Great ideas and life-saving help can come from the smallest person in the room when we slow down and truly listen.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Giant Toby laughed when tiny Pip the ant shouted warning about the shaky bridge! Should he have listened?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "09_03_27",
+      "day": 119,
+      "category": "science-curiosity",
+      "title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
+      "thumb_text": "ONION TEAR GAS?!",
+      "primary_keyword": "why do onions make us cry kids science",
+      "supporting_keywords": [
+        "onion chemistry cartoon",
+        "kitchen science facts kids",
+        "why cutting onions hurts eyes"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Slicing an onion breaks tiny cells that mix enzymes into an invisible vapor; when it hits your eyes, tear glands wash the sting away.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Chomp! Onions sit peacefully on the counter, so why do they launch an invisible tear attack the second you slice them?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "10_03_27",
+      "day": 120,
+      "category": "moral-story",
+      "title": "Ruby's Messy Backpack Rescue: A Place for Everything!",
+      "thumb_text": "TIDY HERO TIME!",
+      "primary_keyword": "staying organized moral story for kids",
+      "supporting_keywords": [
+        "cleaning up responsibility story",
+        "organized backpack kids habit",
+        "tidy room cartoon"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Putting tools and toys back in their home spot saves frustration later and keeps your best treasures safe and ready for action.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Ruby dumped her crumpled backpack looking for her golden paintbrush—out tumbled old apple cores and tangled glue!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "ready_for_upload"
+    },
+    {
+      "id": "11_03_27",
+      "day": 121,
+      "category": "science-curiosity",
+      "title": "Why Does Ice Float on Water Instead of Sinking?",
+      "thumb_text": "WHY DOES ICE FLOAT?!",
+      "primary_keyword": "why does ice float kids science cartoon",
+      "supporting_keywords": [
+        "frozen water crystal expansion",
+        "iceberg buoyancy children",
+        "winter pond science"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Unlike almost everything else, water expands into open crystal hexagons when frozen, making ice lighter than liquid water so lakes never freeze solid!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Drop a rock in water—SINK! Drop a metal spoon—SINK! Why does hard solid ice float on top like a boat?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "12_03_27",
+      "day": 122,
+      "category": "moral-story",
+      "title": "Kip the Chameleon Who Tried Blending In Too Much!",
+      "thumb_text": "BE PROUDLY YOU!",
+      "primary_keyword": "being yourself moral story for kids",
+      "supporting_keywords": [
+        "self confidence cartoon children",
+        "chameleon uniqueness story",
+        "celebrating differences kids"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Copying everyone else hides your own special talents; your unique colors and ideas make the team shine brighter.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Kip copied every animal's spots, stripes, and colors until nobody could even find him! What happened when he showed his true shine?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "13_03_27",
+      "day": 123,
+      "category": "science-curiosity",
+      "title": "Why Does Your Tummy Growl When You Are Hungry?",
+      "thumb_text": "TUMMY RUMBLE SECRET!",
+      "primary_keyword": "why does stomach growl kids science cartoon",
+      "supporting_keywords": [
+        "borborygmi stomach muscles kids",
+        "digestive system cartoon",
+        "human body noises explained"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Your digestive muscles squeeze air and juices down an empty stomach tube like squeezing toothpaste, echoing loud rumbles!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "GRRROWWL! Did a tiny bear sneak inside your belly before lunchtime?! Meet your tummy's vacuum cleaner!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "14_03_27",
+      "day": 124,
+      "category": "moral-story",
+      "title": "Tilly's Library Whisper: Respecting Quiet Spaces!",
+      "thumb_text": "KINDNESS IS QUIET!",
+      "primary_keyword": "respecting quiet spaces kids moral story",
+      "supporting_keywords": [
+        "library manners cartoon",
+        "reading time consideration kids",
+        "good manners story"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Lowering your voice in quiet spaces lets other kids focus, learn, and enjoy peaceful magic together.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Tilly loved zooming around with noisy spaceship sounds—until she zoomed right into the middle of reading circle!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "15_03_27",
+      "day": 125,
+      "category": "science-curiosity",
+      "title": "How Do Chameleons Really Change Colors? Crystal Mirrors!",
+      "thumb_text": "CHAMELEON COLOR SECRET!",
+      "primary_keyword": "how chameleons change color kids science",
+      "supporting_keywords": [
+        "nanocrystals lizard skin kids",
+        "chameleon mood colors cartoon",
+        "animal camouflage facts"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Chameleons do not splash paint inside their skin; they relax or squeeze microscopic light-reflecting crystals to change how color bounces!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Does a chameleon swallow rainbow juice to turn bright neon green and orange?! Look closer with a microscope!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "16_03_27",
+      "day": 126,
+      "category": "moral-story",
+      "title": "Ollie Octopus's Too-Many-Promises Day: Learning to Say No!",
+      "thumb_text": "SMART PROMISES WIN!",
+      "primary_keyword": "not overpromising moral story for kids",
+      "supporting_keywords": [
+        "time management story children",
+        "helping without burning out",
+        "knowing your limits kids"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Trying to say yes to ten things at once leaves everyone waiting; doing two things with all your heart beats ten half-finished promises.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Ollie had eight arms, so he said YES to baking cakes, painting boats, AND juggling clams all at 3 o'clock!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "17_03_27",
+      "day": 127,
+      "category": "science-curiosity",
+      "title": "Why Does Popcorn Pop? The Tiny Steam Rocket Inside!",
+      "thumb_text": "POPCORN EXPLOSION!",
+      "primary_keyword": "why does popcorn pop kids science cartoon",
+      "supporting_keywords": [
+        "kernel water steam physics kids",
+        "food science facts children",
+        "how popcorn works"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Inside each hard popcorn kernel sits a drop of water and starch; heat turns that water into trapped steam until it blasts inside-out!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Why does regular corn just roast, while popcorn goes BANG and turns into a fluffy white cloud?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "18_03_27",
+      "day": 128,
+      "category": "moral-story",
+      "title": "Sammy's Lost Lunchbox: Doing the Right Thing Unseen!",
+      "thumb_text": "INTEGRITY HERO!",
+      "primary_keyword": "integrity moral story for kids cartoon",
+      "supporting_keywords": [
+        "honesty when nobody watches",
+        "returning lost items kids",
+        "character building cartoon"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "True character shines when nobody is watching; returning what isn't yours keeps trust shining everywhere.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Sammy spotted a shiny superhero lunchbox packed with golden cookies on an empty bench! Keep it or find its owner?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "19_03_27",
+      "day": 129,
+      "category": "science-curiosity",
+      "title": "Why Do Flamingos Stand on One Leg? Warm Energy Hack!",
+      "thumb_text": "ONE-LEG FLAMINGO TRICK!",
+      "primary_keyword": "why flamingos stand on one leg kids science",
+      "supporting_keywords": [
+        "bird sleep balance facts kids",
+        "flamingo body heat conservation",
+        "zoo animal science cartoon"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Standing on one leg saves body heat in cold water and triggers a natural knee-lock so flamingos balance effortlessly even while asleep!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Try standing on one foot for thirty seconds—wobbly, right?! Yet pink flamingos NAP on one skinny leg for hours!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "20_03_27",
+      "day": 130,
+      "category": "moral-story",
+      "title": "Penny Penguin's Thank-You Pebble: Gratitude Changes Everything!",
+      "thumb_text": "POWER OF GRATITUDE!",
+      "primary_keyword": "gratitude thankfulness story for kids",
+      "supporting_keywords": [
+        "appreciating small gifts kids",
+        "thank you moral cartoon",
+        "penguin kindness story"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Saying thank you notices the love behind everyday favors and fills both the giver and receiver with instant joy.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Penny grumbled because her mittens were plain gray—until snowy wind taught her who knitted every stitch with love!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "21_03_27",
+      "day": 131,
+      "category": "science-curiosity",
+      "title": "Why Does Sound Travel Faster Underwater Than in Air?",
+      "thumb_text": "UNDERWATER SONAR SPEED!",
+      "primary_keyword": "why sound travels faster in water kids",
+      "supporting_keywords": [
+        "whale song ocean physics kids",
+        "sound waves molecules cartoon",
+        "ocean science facts"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Water molecules sit packed way closer together than air molecules, so sound vibrations pass along the chain over four times faster!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Whisper in a pool and your friend hears crystal clear from far away! Why do whale songs travel across oceans?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "22_03_27",
+      "day": 132,
+      "category": "moral-story",
+      "title": "Benny Beaver's Shortcut Trap: Doing Jobs Right First Time!",
+      "thumb_text": "NO SHORCUT TRAPS!",
+      "primary_keyword": "hard work no shortcuts moral story kids",
+      "supporting_keywords": [
+        "doing your best kids story",
+        "beaver dam teamwork lesson",
+        "careful effort cartoon"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Skipping steps to finish early creates messy fixes later; taking steady care the first time builds work you feel proud of.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Benny tossed loose sticks onto his dam so he could finish early and play—until splashy river waves arrived!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "23_03_27",
+      "day": 133,
+      "category": "science-curiosity",
+      "title": "Why Does Soap Make Bubbles? Tiny Grease Magnets!",
+      "thumb_text": "HOW SOAP BUBBLES CLEAN!",
+      "primary_keyword": "how does soap work kids science cartoon",
+      "supporting_keywords": [
+        "soap molecules water oil kids",
+        "handwashing science children",
+        "bubble chemistry cartoon"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Each soap molecule has a water-loving head and a dirt-grabbing tail that pulls sticky grease and germs off your skin into rinse water!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Plain water just slides right over greasy mud on your hands! How does bubbly soap unlock dirt like magic?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "24_03_27",
+      "day": 134,
+      "category": "moral-story",
+      "title": "Zoe the Zebra Who Forgot to Encourage: Kind Words Lift!",
+      "thumb_text": "LIFT OTHERS UP!",
+      "primary_keyword": "encouraging friends moral story for kids",
+      "supporting_keywords": [
+        "positive words friendship story",
+        "cheering friends on cartoon",
+        "anti-teasing lesson kids"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Laughing when someone trips hurts confidence, while one cheering word gives friends courage to shine.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Zoe giggled when Gus the giraffe tangled his long legs during soccer practice! How did one cheer change the whole game?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "25_03_27",
+      "day": 135,
+      "category": "science-curiosity",
+      "title": "Why Do Leaves Change Color in Fall? Hidden Paint!",
+      "thumb_text": "HIDDEN LEAF RAINBOW!",
+      "primary_keyword": "why leaves change color kids science cartoon",
+      "supporting_keywords": [
+        "chlorophyll autumn leaves kids",
+        "fall colors chemistry children",
+        "tree seasons science"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Yellow and orange pigments sit inside leaves all summer long, hidden by bright green chlorophyll until cool autumn light fades the green away!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Do autumn trees magically paint leaves yellow and orange? Surprise! Those colors were hiding underneath all summer!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "26_03_27",
+      "day": 136,
+      "category": "moral-story",
+      "title": "Hugo Hedgehog's Screen-Off Sunset: Real Play Magic!",
+      "thumb_text": "UNPLUG AND PLAY!",
+      "primary_keyword": "screen time balance moral story for kids",
+      "supporting_keywords": [
+        "too much tablet kids story",
+        "outdoor play adventure cartoon",
+        "healthy screen habits"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Putting tablets down when the timer rings unlocks outdoor adventures, real laughs, and brighter dreams.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Hugo stayed glued to glowing pixel levels all sunny afternoon—missing real fireflies dancing outside his window!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "27_03_27",
+      "day": 137,
+      "category": "science-curiosity",
+      "title": "Why Does Moon Follow Your Car? The Far-Away Trick!",
+      "thumb_text": "WHY MOON FOLLOWS YOU?!",
+      "primary_keyword": "why does the moon follow us kids science",
+      "supporting_keywords": [
+        "parallax illusion moon car kids",
+        "astronomy facts children",
+        "night sky curiosity"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Nearby trees zip past fast, but the Moon sits 239,000 miles away, so your viewing angle barely changes—tricking your brain into thinking it follows!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Zoom down the highway and houses whiz behind you! Yet the giant bright Moon stays right beside your window!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "28_03_27",
+      "day": 138,
+      "category": "moral-story",
+      "title": "Lulu Lamb's Second-Place Smile: Being a Good Sport!",
+      "thumb_text": "FAIR PLAY CHAMPION!",
+      "primary_keyword": "good sportsmanship moral story for kids",
+      "supporting_keywords": [
+        "winning and losing gracefully kids",
+        "congratulating winner cartoon",
+        "team spirit story"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Cheering for the winner even when you came close shows true champion spirit and makes every game fun for everyone.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Lulu sprinted her fastest—yet bunny beat her by a single whisker! Cry and stomp, or show real champion heart?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "29_03_27",
+      "day": 139,
+      "category": "science-curiosity",
+      "title": "How Do Geckos Walk Upside Down on Glass Ceilings?",
+      "thumb_text": "GECKO CEILING SUPERPOWER!",
+      "primary_keyword": "how geckos stick to walls kids science",
+      "supporting_keywords": [
+        "gecko setae van der waals kids",
+        "reptile superpowers cartoon",
+        "amazing animal feet"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Gecko toes have no sticky glue; millions of microscopic hairs grip glass atoms using weak electrical attraction so they stick and lift smoothly!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "WAIT A SECOND! That little green gecko just sprinted upside down across shiny glass! Zero suction cups, zero glue—HOW?!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "30_03_27",
+      "day": 140,
+      "category": "moral-story",
+      "title": "Max's Saving Jar Miracle: Watching Pennies Grow!",
+      "thumb_text": "SMART SAVING POWER!",
+      "primary_keyword": "saving money moral story for kids",
+      "supporting_keywords": [
+        "piggy bank patience kids",
+        "needs vs wants story children",
+        "smart spending cartoon"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Choosing not to spend every coin on tiny passing trinkets lets small savings grow into something truly awesome later.",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Max spent every allowance coin on plastic stickers that broke in two days—until he started the Clear Rocket Jar!",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
+    },
+    {
+      "id": "31_03_27",
+      "day": 141,
+      "category": "moral-story",
+      "title": "Leo & Rhymo's Spring Clean Kindness: Sharing Unused Joy!",
+      "thumb_text": "SHARE THE JOY!",
+      "primary_keyword": "donating toys kindness moral story kids",
+      "supporting_keywords": [
+        "spring cleaning sharing children",
+        "giving to others cartoon",
+        "decluttering with heart kids"
+      ],
+      "score_breakdown": {
+        "audience_demand": 19,
+        "recent_growth": 18,
+        "competition_opportunity": 15,
+        "audience_curiosity": 17,
+        "click_potential": 9,
+        "retention_potential": 9,
+        "production_feasibility": 5,
+        "niche_relevance": 5
+      },
+      "total_score": 97,
+      "fact_summary": "Passing on toys and books you have outgrown clears space in your room and brings huge smiles to kids who will love them next!",
+      "sources": [
+        "https://kidshealth.org",
+        "https://www.zerotothree.org"
+      ],
+      "hook": "Leo's toy chest couldn't even shut! Instead of tossing outgrown puzzles, how did one big blue box spread magic across town?",
+      "visual_focus": "expressive cartoon mascot characters learning emotional skills, science facts, and moral lessons",
+      "status": "pending"
     }
   ]
 }

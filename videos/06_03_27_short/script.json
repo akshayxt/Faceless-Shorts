@@ -1,0 +1,52 @@
+{
+  "title": "Barnaby Bear's Waiting Game: Why Patience Tastes Sweet!",
+  "thumb_text": "GOOD THINGS WAIT!",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "music": "bed",
+  "lead": 0.35,
+  "gap": 0.25,
+  "outro": 0.85,
+  "sources": [
+    "https://kidshealth.org",
+    "https://www.zerotothree.org"
+  ],
+  "lines": [
+    {
+      "text": "Warm cinnamon strawberry pie came out of Mama Bear's oven smelling like heaven!",
+      "caps": "Warm strawberry *PIE | came out smelling like *HEAVEN!"
+    },
+    {
+      "text": "Wait five cool minutes, Barnaby, and I will add double vanilla ice cream!",
+      "caps": "Wait five *MINUTES | for double *VANILLA | ice *CREAM!"
+    },
+    {
+      "text": "Barnaby paced back and forth: Five minutes feels like five hundred years!",
+      "caps": "Five minutes feels like *FIVE | *HUNDRED | *YEARS!"
+    },
+    {
+      "text": "He sneaked his fork closer, ready to gobble a steaming hot corner right away.",
+      "caps": "He sneaked his *FORK | toward the *STEAMING | hot *CORNER."
+    },
+    {
+      "text": "Rhymo tapped the timer: Look how rushing scorches tongues and melts the treat!",
+      "caps": "Rhymo tapped the *TIMER: | Rushing scorches *TONGUES | and ruins *TREATS!"
+    },
+    {
+      "text": "Let's count clouds and sing one silly song while the timer ticks down!",
+      "caps": "Count *CLOUDS | and sing while the timer *TICKS | *DOWN!"
+    },
+    {
+      "text": "DING! The pie was warm perfection, topped with two giant frosty scoops!",
+      "caps": "*DING! Warm perfection | topped with *DOUBLE | frosty *SCOOPS!"
+    },
+    {
+      "text": "Patience turned a hot mess into the best dessert Barnaby ever tasted!",
+      "caps": "*PATIENCE turned a rush | into the *BEST | *DESSERT!"
+    },
+    {
+      "text": "Practice calm waiting and subscribe to BabyBeats Rhymo!",
+      "caps": "Practice calm *WAITING | and *SUBSCRIBE to | *BABYBEATS *RHYMO!"
+    }
+  ]
+}
