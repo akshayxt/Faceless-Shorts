@@ -1,48 +1,8 @@
 {
   "title": "Master Chat Data Logs",
-  "updated_at_ist": "2026-12-04 23:12:27 IST",
-  "total_messages": 1170,
+  "updated_at_ist": "2026-12-04 23:15:22 IST",
+  "total_messages": 1174,
   "recent_messages": [
-    {
-      "msg_id": 27418,
-      "chat_id": -1001997761568,
-      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
-      "sender_id": 6753468481,
-      "sender_username": "Akshat_xt",
-      "sender_name": "Aᴋsʜᴀᴛ ࿐●",
-      "text": "/q",
-      "date_ist": "2026-11-19 11:18:28 IST"
-    },
-    {
-      "msg_id": 27419,
-      "chat_id": -1001997761568,
-      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
-      "sender_id": 6753468481,
-      "sender_username": "Akshat_xt",
-      "sender_name": "Aᴋsʜᴀᴛ ࿐●",
-      "text": "@Unfrozed",
-      "date_ist": "2026-11-19 11:18:41 IST"
-    },
-    {
-      "msg_id": 27422,
-      "chat_id": -1001997761568,
-      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
-      "sender_id": 6753468481,
-      "sender_username": "Akshat_xt",
-      "sender_name": "Aᴋsʜᴀᴛ ࿐●",
-      "text": "/unban @MahiruXTRobot",
-      "date_ist": "2026-11-19 11:25:09 IST"
-    },
-    {
-      "msg_id": 27427,
-      "chat_id": -1001997761568,
-      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
-      "sender_id": 8793375583,
-      "sender_username": "MIkki4na",
-      "sender_name": "𝕽𝔦𝖙𝖎𝖐𝖆💗",
-      "text": "Assistant Started",
-      "date_ist": "2026-11-19 11:25:49 IST"
-    },
     {
       "msg_id": 27428,
       "chat_id": -1001997761568,
@@ -10002,6 +9962,46 @@
       "sender_name": "ᶦᶰᵈ᭄ 𝙰𝚔𝚜𝚑𝚊𝚢 ×͜× メ࿐",
       "text": "/promote@XTAutomationRobot",
       "date_ist": "2026-12-04 23:12:27 IST"
+    },
+    {
+      "msg_id": 31925,
+      "chat_id": -1001997761568,
+      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
+      "sender_id": 8017642813,
+      "sender_username": "Raxx_xt",
+      "sender_name": "ᶦᶰᵈ᭄ 𝙰𝚔𝚜𝚑𝚊𝚢 ×͜× メ࿐",
+      "text": "/staff@XTAutomationRobot",
+      "date_ist": "2026-12-04 23:14:00 IST"
+    },
+    {
+      "msg_id": 31927,
+      "chat_id": -1001997761568,
+      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
+      "sender_id": 8017642813,
+      "sender_username": "Raxx_xt",
+      "sender_name": "ᶦᶰᵈ᭄ 𝙰𝚔𝚜𝚑𝚊𝚢 ×͜× メ࿐",
+      "text": "/demote @TEAMXT_S.",
+      "date_ist": "2026-12-04 23:14:53 IST"
+    },
+    {
+      "msg_id": 31930,
+      "chat_id": -1001997761568,
+      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
+      "sender_id": 8017642813,
+      "sender_username": "Raxx_xt",
+      "sender_name": "ᶦᶰᵈ᭄ 𝙰𝚔𝚜𝚑𝚊𝚢 ×͜× メ࿐",
+      "text": "/demote@XTAutomationRobot",
+      "date_ist": "2026-12-04 23:15:04 IST"
+    },
+    {
+      "msg_id": 31932,
+      "chat_id": -1001997761568,
+      "chat_title": "𝐓𝐄𝐀𝐌冬𝗫𝗧",
+      "sender_id": 8017642813,
+      "sender_username": "Raxx_xt",
+      "sender_name": "ᶦᶰᵈ᭄ 𝙰𝚔𝚜𝚑𝚊𝚢 ×͜× メ࿐",
+      "text": "/demote @TEAMXT_S",
+      "date_ist": "2026-12-04 23:15:22 IST"
     }
   ]
 }
