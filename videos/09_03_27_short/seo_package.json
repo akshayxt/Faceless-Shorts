@@ -3,6 +3,94 @@
   "format": "short",
   "title_options": [
     {
+      "title": "Why Onions Make Us Cry?",
+      "chars": 23,
+      "score": 98,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Do Onions Make Us Cry?",
+      "chars": 26,
+      "score": 98,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Does Onions Make Us Cry?",
+      "chars": 28,
+      "score": 98,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Do Onions Make People Cry?",
+      "chars": 30,
+      "score": 98,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Onions Make Us Cry? #Shorts",
+      "chars": 31,
+      "score": 94,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Do Onions Make Us Cry? #Shorts",
+      "chars": 34,
+      "score": 94,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Does Onions Make Us Cry? #Shorts",
+      "chars": 36,
+      "score": 94,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Do Onions Make People Cry? #Shorts",
+      "chars": 38,
+      "score": 94,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
       "title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
       "chars": 50,
       "score": 62,
@@ -41,27 +129,16 @@
       ]
     }
   ],
-  "selected_title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
+  "selected_title": "Why Onions Make Us Cry?",
   "selected_title_lint": {
-    "title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
-    "chars": 50,
-    "score": 62,
+    "title": "Why Onions Make Us Cry?",
+    "chars": 23,
+    "score": 98,
     "issues": [
-      [
-        "mobile",
-        "a mobile feed shows about \"Why Do Onions Make You Cry? The Ninja...\" - check the subject survives"
-      ],
       [
         "no-number",
         "no number, date or name - the most reliable single fix"
-      ],
-      [
-        "duplicate",
-        "thumbnail repeats the title on gas - the thumbnail should say what the title does not"
       ]
-    ],
-    "good": [
-      "50 characters, inside the 60-character desktop cut"
     ]
   },
   "thumb_text": "ONION TEAR GAS?!",
@@ -87,19 +164,39 @@
   ],
   "target_search_queries": [
     "why do onions make us cry kids science",
-    "onion chemistry cartoon",
-    "kitchen science facts kids",
-    "why cutting onions hurts eyes"
+    "why do onions make us cry",
+    "why does onions make us cry",
+    "why onions make us cry"
   ],
   "realtime_seo": {
-    "mode": "local_curated",
-    "fetched_at_ist": null,
-    "live_yt_suggest_queries": [],
+    "mode": "live_us_autocomplete_and_trends",
+    "fetched_at_ist": "2026-12-04T23:33:20.450841+05:30",
+    "live_yt_suggest_queries": [
+      "why do onions make us cry",
+      "why does onions make us cry",
+      "why onions make us cry",
+      "why do onions make people cry",
+      "onion chemistry",
+      "onion chemical",
+      "onions are like ogres"
+    ],
     "matched_safe_us_trends": [],
-    "observed_us_hashtags": []
+    "observed_us_hashtags": [
+      "#shorts",
+      "#facts",
+      "#kids",
+      "#humanbodyfacts",
+      "#sciencefacts"
+    ]
   },
-  "description": "Why Do Onions Make You Cry? The Ninja Gas Defense! — Chomp! Onions sit peacefully on the counter, so why do they launch an invisible tear attack the second you slice them?!\nKids science answer for \"why do onions make us cry kids science\" with fun 2D animation by BabyBeats Rhymo!\n\nSlicing an onion breaks tiny cells that mix enzymes into an invisible vapor; when it hits your eyes, tear glands wash the sting away.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "description": "Why Onions Make Us Cry? — Chomp! Onions sit peacefully on the counter, so why do they launch an invisible tear attack the second you slice them?!\nKids science answer for \"why do onions make us cry kids science\" with fun 2D animation by BabyBeats Rhymo!\n\nSlicing an onion breaks tiny cells that mix enzymes into an invisible vapor; when it hits your eyes, tear glands wash the sting away.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nPopular Kids Science Searches (US):\n- why do onions make us cry\n- why does onions make us cry\n- why onions make us cry\n- why do onions make people cry\n- onion chemistry\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts #facts",
   "tags": [
+    "why do onions make us cry",
+    "why does onions make us cry",
+    "why onions make us cry",
+    "why do onions make people cry",
+    "onion chemistry",
+    "onion chemical",
     "why do onions make us cry kids science",
     "onion chemistry cartoon",
     "kitchen science facts kids",
@@ -108,16 +205,15 @@
     "kids science cartoon",
     "science for kids",
     "educational cartoons for kids",
-    "fun facts for kids",
-    "youtube shorts",
-    "shorts"
+    "fun facts for kids"
   ],
   "hashtags": [
     "#BabyBeatsRhymo",
     "#KidsScience",
     "#ScienceForKids",
     "#EducationalCartoons",
-    "#Shorts"
+    "#Shorts",
+    "#facts"
   ],
   "chapters": [],
   "pinned_comment": "Did you know this before today? Drop your next curious science question below!",

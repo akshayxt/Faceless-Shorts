@@ -3790,9 +3790,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\01_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "VkDS2dKwA9s",
+      "youtube_url": "https://www.youtube.com/watch?v=VkDS2dKwA9s",
       "scheduled_publish_est": "2027-03-01T15:30:00-05:00",
       "publish_at": "2027-03-01T20:30:00Z",
       "video_specs": {
@@ -3801,7 +3801,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:36:11.456615+05:30"
+      "updated_at_ist": "2026-12-04T22:36:11.456615+05:30",
+      "seo_txt_path": "videos/01_03_27_short/renders/01_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-04T23:33:20.866310+05:30",
+      "realtime_seo_score": 34,
+      "realtime_seo_queries": [
+        "why is the sky blue kids science cartoon",
+        "rayleigh scattering kids",
+        "sunlight colors prism children",
+        "sky color science facts"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-04T23:33:32.331222+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "02_03_27_short",
@@ -3814,9 +3826,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\02_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "tLsMoECcDwY",
+      "youtube_url": "https://www.youtube.com/watch?v=tLsMoECcDwY",
       "scheduled_publish_est": "2027-03-02T15:30:00-05:00",
       "publish_at": "2027-03-02T20:30:00Z",
       "video_specs": {
@@ -3825,7 +3837,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:36:11.605603+05:30"
+      "updated_at_ist": "2026-12-04T22:36:11.605603+05:30",
+      "seo_txt_path": "videos/02_03_27_short/renders/02_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-04T23:33:21.251681+05:30",
+      "realtime_seo_score": 62,
+      "realtime_seo_queries": [
+        "never give up moral story for kids",
+        "never give up moral story in english",
+        "never give up moral story",
+        "science facts for kids"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-04T23:33:37.419848+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "03_03_27_short",
@@ -3838,9 +3862,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\03_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "DuKrBpyWtzs",
+      "youtube_url": "https://www.youtube.com/watch?v=DuKrBpyWtzs",
       "scheduled_publish_est": "2027-03-03T15:30:00-05:00",
       "publish_at": "2027-03-03T20:30:00Z",
       "video_specs": {
@@ -3849,7 +3873,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:36:11.643737+05:30"
+      "updated_at_ist": "2026-12-04T22:36:11.643737+05:30",
+      "seo_txt_path": "videos/03_03_27_short/renders/03_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-04T23:33:21.648959+05:30",
+      "realtime_seo_score": 62,
+      "realtime_seo_queries": [
+        "how bees make honey kids science cartoon",
+        "how do bees make honey mystery science",
+        "how honey bees make honey",
+        "how bees make honey"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-04T23:33:43.346448+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "04_03_27_short",
@@ -3862,9 +3898,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\04_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "PpH2eBh0bRY",
+      "youtube_url": "https://www.youtube.com/watch?v=PpH2eBh0bRY",
       "scheduled_publish_est": "2027-03-04T15:30:00-05:00",
       "publish_at": "2027-03-04T20:30:00Z",
       "video_specs": {
@@ -3873,7 +3909,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:36:11.713260+05:30"
+      "updated_at_ist": "2026-12-04T22:36:11.713260+05:30",
+      "seo_txt_path": "videos/04_03_27_short/renders/04_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-04T23:33:21.955262+05:30",
+      "realtime_seo_score": 66,
+      "realtime_seo_queries": [
+        "saying sorry moral story for children",
+        "fixing mistakes",
+        "science facts for kids",
+        "interesting science facts for kids"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-04T23:34:18.606329+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "05_03_27_short",
@@ -3886,9 +3934,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\05_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "ouUZq_0Cbt4",
+      "youtube_url": "https://www.youtube.com/watch?v=ouUZq_0Cbt4",
       "scheduled_publish_est": "2027-03-05T15:30:00-05:00",
       "publish_at": "2027-03-05T20:30:00Z",
       "video_specs": {
@@ -3897,7 +3945,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:36:11.807374+05:30"
+      "updated_at_ist": "2026-12-04T22:36:11.807374+05:30",
+      "seo_txt_path": "videos/05_03_27_short/renders/05_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-04T23:33:22.263159+05:30",
+      "realtime_seo_score": 66,
+      "realtime_seo_queries": [
+        "lightning and thunder science for kids",
+        "lightning and thunder science",
+        "lightning and thunder reason",
+        "lightning and thunder formation"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-04T23:34:23.583652+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "06_03_27_short",
@@ -4020,6 +4080,6 @@
       "updated_at_ist": "2026-12-04T22:36:12.537996+05:30"
     }
   ],
-  "realtime_seo_last_sync_ist": "2026-12-04T22:13:49.814329+05:30",
+  "realtime_seo_last_sync_ist": "2026-12-04T23:33:24.131131+05:30",
   "realtime_seo_us_trends_checked": 10
 }

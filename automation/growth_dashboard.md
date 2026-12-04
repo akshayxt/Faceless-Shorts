@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-12-04 22:36:39 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-12-04 23:34:26 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,8 +17,8 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `5` days / **`1000.0` subs/day** |
-| Videos Rendered & Verified | **`120`** (`110` uploaded/scheduled, `10` remaining) |
-| Real-Time US SEO Sync | `2026-12-04T22:13:49.814329+05:30` |
+| Videos Rendered & Verified | **`120`** (`115` uploaded/scheduled, `5` remaining) |
+| Real-Time US SEO Sync | `2026-12-04T23:33:24.131131+05:30` |
 | Topic Backlog Remaining | `22` pending out of `113` scored |
 
 ## 2. Production & Upload Queue Status
@@ -135,16 +135,16 @@
 | `26_02_27_short` | short | The Bunny Who Never Shared His Crayons: The Colorful Masterp | 85/100 | 2027-02-26 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [26_02_27_short.mp4](videos/26_02_27_short/renders/26_02_27_short.mp4) |
 | `27_02_27_short` | short | Why Do We Sweat? Your Built-In Air Conditioner! | 85/100 | 2027-02-27 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [27_02_27_short.mp4](videos/27_02_27_short/renders/27_02_27_short.mp4) |
 | `28_02_27_short` | short | Leo's Morning Routine Victory: Five Minutes Ahead of Time! | 85/100 | 2027-02-28 15:30:00 EST | 1080x1920, 38.0s | `SCHEDULED` | [28_02_27_short.mp4](videos/28_02_27_short/renders/28_02_27_short.mp4) |
-| `01_03_27_short` | short | Why Is the Sky Blue? Sunlight's Secret Color Trick! | —/100 | 2027-03-01 15:30:00 EST | 1080x1920, 43.47s | `READY_FOR_UPLOAD` | [01_03_27_short.mp4](videos/01_03_27_short/renders/01_03_27_short.mp4) |
-| `02_03_27_short` | short | Milo the Squirrel Who Gave Up Too Fast: One More Try! | —/100 | 2027-03-02 15:30:00 EST | 1080x1920, 42.05s | `READY_FOR_UPLOAD` | [02_03_27_short.mp4](videos/02_03_27_short/renders/02_03_27_short.mp4) |
-| `03_03_27_short` | short | How Do Honeybees Make Sweet Honey? Bubble Magic! | —/100 | 2027-03-03 15:30:00 EST | 1080x1920, 42.17s | `READY_FOR_UPLOAD` | [03_03_27_short.mp4](videos/03_03_27_short/renders/03_03_27_short.mp4) |
-| `04_03_27_short` | short | Nora's Secret Apology Note: Fixing Hurt Feelings! | —/100 | 2027-03-04 15:30:00 EST | 1080x1920, 43.93s | `READY_FOR_UPLOAD` | [04_03_27_short.mp4](videos/04_03_27_short/renders/04_03_27_short.mp4) |
-| `05_03_27_short` | short | Why Does Lightning Flash Before Thunder Booms? | —/100 | 2027-03-05 15:30:00 EST | 1080x1920, 46.43s | `READY_FOR_UPLOAD` | [05_03_27_short.mp4](videos/05_03_27_short/renders/05_03_27_short.mp4) |
-| `06_03_27_short` | short | Barnaby Bear's Waiting Game: Why Patience Tastes Sweet! | —/100 | 2027-03-06 15:30:00 EST | 1080x1920, 42.96s | `READY_FOR_UPLOAD` | [06_03_27_short.mp4](videos/06_03_27_short/renders/06_03_27_short.mp4) |
-| `07_03_27_short` | short | Why Do Owls Spin Their Heads Almost All the Way Around? | —/100 | 2027-03-07 15:30:00 EST | 1080x1920, 45.37s | `READY_FOR_UPLOAD` | [07_03_27_short.mp4](videos/07_03_27_short/renders/07_03_27_short.mp4) |
-| `08_03_27_short` | short | Toby the Elephant Who Listened to Tiny Voices! | —/100 | 2027-03-08 15:30:00 EST | 1080x1920, 46.92s | `READY_FOR_UPLOAD` | [08_03_27_short.mp4](videos/08_03_27_short/renders/08_03_27_short.mp4) |
-| `09_03_27_short` | short | Why Do Onions Make You Cry? The Ninja Gas Defense! | —/100 | 2027-03-09 15:30:00 EST | 1080x1920, 45.83s | `READY_FOR_UPLOAD` | [09_03_27_short.mp4](videos/09_03_27_short/renders/09_03_27_short.mp4) |
-| `10_03_27_short` | short | Ruby's Messy Backpack Rescue: A Place for Everything! | —/100 | 2027-03-10 15:30:00 EST | 1080x1920, 44.62s | `READY_FOR_UPLOAD` | [10_03_27_short.mp4](videos/10_03_27_short/renders/10_03_27_short.mp4) |
+| `01_03_27_short` | short | Why Is the Sky Blue? Sunlight's Secret Color Trick! | 34/100 | 2027-03-01 15:30:00 EST | 1080x1920, 43.47s | `SCHEDULED` | [01_03_27_short.mp4](videos/01_03_27_short/renders/01_03_27_short.mp4) |
+| `02_03_27_short` | short | Milo the Squirrel Who Gave Up Too Fast: One More Try! | 62/100 | 2027-03-02 15:30:00 EST | 1080x1920, 42.05s | `SCHEDULED` | [02_03_27_short.mp4](videos/02_03_27_short/renders/02_03_27_short.mp4) |
+| `03_03_27_short` | short | How Do Honeybees Make Sweet Honey? Bubble Magic! | 62/100 | 2027-03-03 15:30:00 EST | 1080x1920, 42.17s | `SCHEDULED` | [03_03_27_short.mp4](videos/03_03_27_short/renders/03_03_27_short.mp4) |
+| `04_03_27_short` | short | Nora's Secret Apology Note: Fixing Hurt Feelings! | 66/100 | 2027-03-04 15:30:00 EST | 1080x1920, 43.93s | `SCHEDULED` | [04_03_27_short.mp4](videos/04_03_27_short/renders/04_03_27_short.mp4) |
+| `05_03_27_short` | short | Why Does Lightning Flash Before Thunder Booms? | 66/100 | 2027-03-05 15:30:00 EST | 1080x1920, 46.43s | `SCHEDULED` | [05_03_27_short.mp4](videos/05_03_27_short/renders/05_03_27_short.mp4) |
+| `06_03_27_short` | short | Barnaby Bear's Waiting Game: Why Patience Tastes Sweet! | 80/100 | 2027-03-06 15:30:00 EST | 1080x1920, 42.96s | `READY_FOR_UPLOAD` | [06_03_27_short.mp4](videos/06_03_27_short/renders/06_03_27_short.mp4) |
+| `07_03_27_short` | short | Owls Can't Move Their Eyes! | 94/100 | 2027-03-07 15:30:00 EST | 1080x1920, 45.37s | `READY_FOR_UPLOAD` | [07_03_27_short.mp4](videos/07_03_27_short/renders/07_03_27_short.mp4) |
+| `08_03_27_short` | short | Toby the Elephant Who Listened to Tiny Voices! | 80/100 | 2027-03-08 15:30:00 EST | 1080x1920, 46.92s | `READY_FOR_UPLOAD` | [08_03_27_short.mp4](videos/08_03_27_short/renders/08_03_27_short.mp4) |
+| `09_03_27_short` | short | Why Onions Make Us Cry? | 98/100 | 2027-03-09 15:30:00 EST | 1080x1920, 45.83s | `READY_FOR_UPLOAD` | [09_03_27_short.mp4](videos/09_03_27_short/renders/09_03_27_short.mp4) |
+| `10_03_27_short` | short | Ruby's Messy Backpack Rescue: A Place for Everything! | 66/100 | 2027-03-10 15:30:00 EST | 1080x1920, 44.62s | `READY_FOR_UPLOAD` | [10_03_27_short.mp4](videos/10_03_27_short/renders/10_03_27_short.mp4) |
 
 ### Publishing Status Note
 - Automated unattended publishing runs via [`youtube_direct_upload.py`](file:///G:/Faceless-Shorts/automation/youtube_direct_upload.py) once Google OAuth credentials (`client_secrets.json`) are placed in `G:/Faceless-Shorts/automation/creds/`, **or** by opening a fresh chat session where `zapier_zapier` MCP tools are loaded and triggering upload from `upload_queue.json`.
@@ -167,19 +167,5 @@
 
 ## 4. Automation Loop Heartbeat (Latest Entries)
 ```text
-[2026-11-12 11:09:51 IST] [DASHBOARD]   File "G:\Faceless-Shorts\automation\refresh_dashboard.py", line 25, in read_json
-[2026-11-12 11:09:51 IST] [DASHBOARD]     return json.loads(p.read_text(encoding="utf-8"))
-[2026-11-12 11:09:51 IST] [DASHBOARD]            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-[2026-11-12 11:09:51 IST] [DASHBOARD]   File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
-[2026-11-12 11:09:51 IST] [DASHBOARD]     return _default_decoder.decode(s)
-[2026-11-12 11:09:51 IST] [DASHBOARD]            ~~~~~~~~~~~~~~~~~~~~~~~^^^
-[2026-11-12 11:09:51 IST] [DASHBOARD]   File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
-[2026-11-12 11:09:51 IST] [DASHBOARD]     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
-[2026-11-12 11:09:51 IST] [DASHBOARD]                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-[2026-11-12 11:09:51 IST] [DASHBOARD]   File "C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
-[2026-11-12 11:09:51 IST] [DASHBOARD]     obj, end = self.scan_once(s, idx)
-[2026-11-12 11:09:51 IST] [DASHBOARD]                ~~~~~~~~~~~~~~^^^^^^^^
-[2026-11-12 11:09:51 IST] [DASHBOARD] json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 355 column 1 (char 15107)
-[2026-11-12 11:09:51 IST] [DASHBOARD] EXIT CODE=1: C:\Users\Admin\.faceless-shorts\venv\Scripts\python.exe G:\Faceless-Shorts\automation\refresh_dashboard.py
-[2026-11-12 11:10:52 IST] STOP_AUTOPILOT sentinel detected. Exiting cleanly.
+No log lines recorded yet.
 ```

@@ -1,6 +1,6 @@
 {
-  "last_updated_ist": "2026-11-30 05:33:23 IST",
-  "total_archived": 110,
+  "last_updated_ist": "2026-12-04 23:34:23 IST",
+  "total_archived": 115,
   "videos": [
     {
       "id": "day01_short",
@@ -1103,6 +1103,56 @@
       "publish_date": "2027-02-28T20:30:00Z",
       "format": "short",
       "archived_at_ist": "2026-11-29 23:33:23 IST"
+    },
+    {
+      "id": "01_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\01_03_27_short\\renders\\01_03_27_short.mp4",
+      "title": "Why Is the Sky Blue? Sunlight's Secret Color Trick!",
+      "youtube_video_id": "VkDS2dKwA9s",
+      "uploaded_date": "2026-12-04T23:33:32.331222+05:30",
+      "publish_date": "2027-03-01T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-04 23:33:32 IST"
+    },
+    {
+      "id": "02_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\02_03_27_short\\renders\\02_03_27_short.mp4",
+      "title": "Milo the Squirrel Who Gave Up Too Fast: One More Try!",
+      "youtube_video_id": "tLsMoECcDwY",
+      "uploaded_date": "2026-12-04T23:33:37.419848+05:30",
+      "publish_date": "2027-03-02T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-04 23:33:37 IST"
+    },
+    {
+      "id": "03_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\03_03_27_short\\renders\\03_03_27_short.mp4",
+      "title": "How Do Honeybees Make Sweet Honey? Bubble Magic!",
+      "youtube_video_id": "DuKrBpyWtzs",
+      "uploaded_date": "2026-12-04T23:33:43.346448+05:30",
+      "publish_date": "2027-03-03T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-04 23:33:43 IST"
+    },
+    {
+      "id": "04_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\04_03_27_short\\renders\\04_03_27_short.mp4",
+      "title": "Nora's Secret Apology Note: Fixing Hurt Feelings!",
+      "youtube_video_id": "PpH2eBh0bRY",
+      "uploaded_date": "2026-12-04T23:34:18.606329+05:30",
+      "publish_date": "2027-03-04T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-04 23:34:18 IST"
+    },
+    {
+      "id": "05_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\05_03_27_short\\renders\\05_03_27_short.mp4",
+      "title": "Why Does Lightning Flash Before Thunder Booms?",
+      "youtube_video_id": "ouUZq_0Cbt4",
+      "uploaded_date": "2026-12-04T23:34:23.583652+05:30",
+      "publish_date": "2027-03-05T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-04 23:34:23 IST"
     }
   ]
 }
