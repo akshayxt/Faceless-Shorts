@@ -1,0 +1,134 @@
+{
+  "topic_id": "04_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Nora's Secret Apology Note: Fixing Hurt Feelings!",
+      "chars": 49,
+      "score": 66,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Nora's Secret Apology Note: Fixing Hurt...\" - check the subject survives"
+        ],
+        [
+          "vague",
+          "secret - swap for a number, a name or a date"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Nora's Secret Apology Note: Fixing Hurt Feelings! #Shorts",
+      "chars": 57,
+      "score": 66,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Nora's Secret Apology Note: Fixing Hurt...\" - check the subject survives"
+        ],
+        [
+          "vague",
+          "secret - swap for a number, a name or a date"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Nora's Secret Apology Note: Fixing Hurt Feelings!",
+  "selected_title_lint": {
+    "title": "Nora's Secret Apology Note: Fixing Hurt Feelings!",
+    "chars": 49,
+    "score": 66,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Nora's Secret Apology Note: Fixing Hurt...\" - check the subject survives"
+      ],
+      [
+        "vague",
+        "secret - swap for a number, a name or a date"
+      ],
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ]
+    ],
+    "good": [
+      "49 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  "thumb_text": "SORRY IS STRONG!",
+  "hook_lint": {
+    "hook": "Nora accidentally knocked over Maya's giant block castle and ran away hiding! How did a paper heart fix everything?",
+    "properties": {
+      "SPECIFICITY": 46,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 59,
+      "BREVITY": 100
+    },
+    "verdict": 39,
+    "band": "WEAK",
+    "formula": "The Question",
+    "matched": 1
+  },
+  "primary_keyword": "saying sorry moral story for children",
+  "supporting_keywords": [
+    "apology and forgiveness kids",
+    "fixing mistakes cartoon story",
+    "empathy friendship children"
+  ],
+  "target_search_queries": [
+    "saying sorry moral story for children",
+    "apology and forgiveness kids",
+    "fixing mistakes cartoon story",
+    "empathy friendship children"
+  ],
+  "realtime_seo": {
+    "mode": "local_curated",
+    "fetched_at_ist": null,
+    "live_yt_suggest_queries": [],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": []
+  },
+  "description": "Nora's Secret Apology Note: Fixing Hurt Feelings! — Nora accidentally knocked over Maya's giant block castle and ran away hiding! How did a paper heart fix everything?\nKids science answer for \"saying sorry moral story for children\" with fun 2D animation by BabyBeats Rhymo!\n\nAdmitting a mistake and saying a sincere sorry takes real courage; owning up heals hurt feelings and makes friendships stronger.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "tags": [
+    "saying sorry moral story for children",
+    "apology and forgiveness kids",
+    "fixing mistakes cartoon story",
+    "empathy friendship children",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids",
+    "youtube shorts",
+    "shorts"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}
