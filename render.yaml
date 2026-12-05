@@ -29,7 +29,7 @@ services:
       - key: ZAPIER_MCP_TOKEN
         sync: false
       - key: TELEGRAM_BOT_TOKEN
-        sync: false
+        value: "9048186017:AAEVdDSqUwv_LaKXLDjJkTZXNmDLOLawMkA"
       - key: TELEGRAM_OWNER_ID
         value: "8017642813"
       - key: MAKE_WEBHOOK_URL
