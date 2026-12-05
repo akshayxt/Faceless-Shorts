@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-12-05 10:33:40 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-12-05 10:36:17 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -18,7 +18,7 @@
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `4` days / **`1250.0` subs/day** |
 | Videos Rendered & Verified | **`120`** (`115` uploaded/scheduled, `5` remaining) |
-| Real-Time US SEO Sync | `2026-12-05T10:33:35.150484+05:30` |
+| Real-Time US SEO Sync | `2026-12-05T10:36:13.804520+05:30` |
 | Topic Backlog Remaining | `22` pending out of `113` scored |
 
 ## 2. Production & Upload Queue Status
