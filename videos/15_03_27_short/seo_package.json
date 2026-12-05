@@ -3,6 +3,21 @@
   "format": "short",
   "title_options": [
     {
+      "title": "How Does a Chameleon Change Colors?",
+      "chars": 35,
+      "score": 80,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ],
+        [
+          "duplicate",
+          "thumbnail repeats the title on chameleon - the thumbnail should say what the title does not"
+        ]
+      ]
+    },
+    {
       "title": "How Do Chameleons Really Change Colors? Crystal Mirrors!",
       "chars": 56,
       "score": 80,
@@ -14,6 +29,25 @@
         [
           "no-number",
           "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "How Does a Chameleon Change Colors? #Shorts",
+      "chars": 43,
+      "score": 62,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"How Does a Chameleon Change Colors?...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ],
+        [
+          "duplicate",
+          "thumbnail repeats the title on chameleon - the thumbnail should say what the title does not"
         ]
       ]
     }
@@ -61,19 +95,36 @@
   ],
   "target_search_queries": [
     "how chameleons change color kids science",
-    "nanocrystals lizard skin kids",
-    "chameleon mood colors cartoon",
-    "animal camouflage facts"
+    "chameleon changing color science",
+    "how does a chameleon change colors",
+    "how does a chameleon change its colour"
   ],
   "realtime_seo": {
-    "mode": "local_curated",
-    "fetched_at_ist": null,
-    "live_yt_suggest_queries": [],
+    "mode": "live_us_autocomplete_and_trends",
+    "fetched_at_ist": "2026-12-05T11:33:15.855502+05:30",
+    "live_yt_suggest_queries": [
+      "chameleon changing color science",
+      "how does a chameleon change colors",
+      "how does a chameleon change its colour",
+      "chameleon cartoons",
+      "chameleon colorful"
+    ],
     "matched_safe_us_trends": [],
-    "observed_us_hashtags": []
+    "observed_us_hashtags": [
+      "#shorts",
+      "#facts",
+      "#kids",
+      "#humanbodyfacts",
+      "#sciencefacts"
+    ]
   },
-  "description": "How Do Chameleons Really Change Colors? Crystal Mirrors! — Does a chameleon swallow rainbow juice to turn bright neon green and orange?! Look closer with a microscope!\nKids science answer for \"how chameleons change color kids science\" with fun 2D animation by BabyBeats Rhymo!\n\nChameleons do not splash paint inside their skin; they relax or squeeze microscopic light-reflecting crystals to change how color bounces!\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts",
+  "description": "How Do Chameleons Really Change Colors? Crystal Mirrors! — Does a chameleon swallow rainbow juice to turn bright neon green and orange?! Look closer with a microscope!\nKids science answer for \"how chameleons change color kids science\" with fun 2D animation by BabyBeats Rhymo!\n\nChameleons do not splash paint inside their skin; they relax or squeeze microscopic light-reflecting crystals to change how color bounces!\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nPopular Kids Science Searches (US):\n- chameleon changing color science\n- how does a chameleon change colors\n- how does a chameleon change its colour\n- chameleon cartoons\n- chameleon colorful\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts #facts",
   "tags": [
+    "chameleon changing color science",
+    "how does a chameleon change colors",
+    "how does a chameleon change its colour",
+    "chameleon cartoons",
+    "chameleon colorful",
     "how chameleons change color kids science",
     "nanocrystals lizard skin kids",
     "chameleon mood colors cartoon",
@@ -83,15 +134,15 @@
     "science for kids",
     "educational cartoons for kids",
     "fun facts for kids",
-    "youtube shorts",
-    "shorts"
+    "youtube shorts"
   ],
   "hashtags": [
     "#BabyBeatsRhymo",
     "#KidsScience",
     "#ScienceForKids",
     "#EducationalCartoons",
-    "#Shorts"
+    "#Shorts",
+    "#facts"
   ],
   "chapters": [],
   "pinned_comment": "Did you know this before today? Drop your next curious science question below!",

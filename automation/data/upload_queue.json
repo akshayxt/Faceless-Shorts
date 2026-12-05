@@ -4080,6 +4080,30 @@
       "updated_at_ist": "2026-12-04T22:36:12.537996+05:30"
     },
     {
+      "id": "11_03_27_short",
+      "topic_id": "11_03_27",
+      "format": "short",
+      "scheduled_slot_est": "15:30 EST",
+      "title": "Why Does Ice Float on Water Instead of Sinking?",
+      "video_path": "G:\\Faceless-Shorts\\videos\\11_03_27_short\\renders\\11_03_27_short.mp4",
+      "thumb_path": "G:\\Faceless-Shorts\\videos\\11_03_27_short\\renders\\11_03_27_thumb.jpg",
+      "seo_path": "G:\\Faceless-Shorts\\videos\\11_03_27_short\\seo_package.json",
+      "made_for_kids": true,
+      "category_id": "27",
+      "status": "READY_FOR_UPLOAD",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "scheduled_publish_est": "2027-03-11T15:30:00-05:00",
+      "publish_at": "2027-03-11T20:30:00Z",
+      "video_specs": {
+        "duration_sec": 48.76,
+        "size_bytes": 5918471,
+        "width": 1080,
+        "height": 1920
+      },
+      "updated_at_ist": "2026-12-04T22:57:37.459376+05:30"
+    },
+    {
       "id": "12_03_27_short",
       "topic_id": "12_03_27",
       "format": "short",
@@ -4152,30 +4176,6 @@
       "updated_at_ist": "2026-12-04T22:52:18.858609+05:30"
     },
     {
-      "id": "11_03_27_short",
-      "topic_id": "11_03_27",
-      "format": "short",
-      "scheduled_slot_est": "15:30 EST",
-      "title": "Why Does Ice Float on Water Instead of Sinking?",
-      "video_path": "G:\\Faceless-Shorts\\videos\\11_03_27_short\\renders\\11_03_27_short.mp4",
-      "thumb_path": "G:\\Faceless-Shorts\\videos\\11_03_27_short\\renders\\11_03_27_thumb.jpg",
-      "seo_path": "G:\\Faceless-Shorts\\videos\\11_03_27_short\\seo_package.json",
-      "made_for_kids": true,
-      "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
-      "scheduled_publish_est": "2027-03-11T15:30:00-05:00",
-      "publish_at": "2027-03-11T20:30:00Z",
-      "video_specs": {
-        "duration_sec": 48.76,
-        "size_bytes": 5918471,
-        "width": 1080,
-        "height": 1920
-      },
-      "updated_at_ist": "2026-12-04T22:57:37.459376+05:30"
-    },
-    {
       "id": "15_03_27_short",
       "topic_id": "15_03_27",
       "format": "short",
@@ -4200,6 +4200,6 @@
       "updated_at_ist": "2026-12-04T22:57:38.958532+05:30"
     }
   ],
-  "realtime_seo_last_sync_ist": "2026-12-05T10:36:13.804520+05:30",
+  "realtime_seo_last_sync_ist": "2026-12-05T11:33:19.426777+05:30",
   "realtime_seo_us_trends_checked": 10
 }
