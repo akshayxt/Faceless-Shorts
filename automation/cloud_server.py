@@ -52,6 +52,9 @@ _STATE: dict = {
     "runs_completed": 0,
 }
 
+# Keep-alive config: ping self every KEEP_ALIVE_MINUTES to prevent Render free-tier sleep
+KEEP_ALIVE_MINUTES = int(os.environ.get("KEEP_ALIVE_MINUTES", "5"))
+
 
 def _now_ist() -> str:
     return datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S IST")
@@ -339,6 +342,24 @@ def _internal_scheduler(interval_hours: float) -> None:
         _execute_cycle(max_uploads=10, dry_run=False, sync_only=False)
 
 
+def _keep_alive_ping() -> None:
+    """Periodically ping /health to keep Render free tier awake."""
+    import urllib.request
+
+    if KEEP_ALIVE_MINUTES <= 0:
+        return
+    interval_sec = KEEP_ALIVE_MINUTES * 60
+    port = os.environ.get("PORT", "8080")
+    url = f"http://127.0.0.1:{port}/health"
+
+    while True:
+        time.sleep(interval_sec)
+        try:
+            urllib.request.urlopen(url, timeout=10).read()
+        except Exception as exc:
+            print(f"KEEP_ALIVE_WARN: {exc}", flush=True)
+
+
 def _startup_sync() -> None:
     try:
         res = pull_state_files()
@@ -376,6 +397,10 @@ def main() -> int:
     interval_h = float(os.environ.get("AUTO_INTERVAL_HOURS", "6"))
     if interval_h > 0:
         threading.Thread(target=_internal_scheduler, args=(interval_h,), daemon=True).start()
+
+    if KEEP_ALIVE_MINUTES > 0:
+        threading.Thread(target=_keep_alive_ping, daemon=True).start()
+        print(f"KEEP_ALIVE_ENABLED: pinging /health every {KEEP_ALIVE_MINUTES} minutes", flush=True)
 
     httpd = ThreadedCloudServer((args.host, args.port), CloudAutopilotHandler)
     print(f"BABYBEATS_CLOUD_SERVER_READY listening={args.host}:{args.port} interval_hours={interval_h}", flush=True)
