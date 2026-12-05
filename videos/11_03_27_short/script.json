@@ -1,0 +1,52 @@
+{
+  "title": "Why Does Ice Float on Water Instead of Sinking?",
+  "thumb_text": "WHY DOES ICE FLOAT?!",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "music": "bed",
+  "lead": 0.35,
+  "gap": 0.25,
+  "outro": 0.85,
+  "sources": [
+    "https://kidshealth.org",
+    "https://www.zerotothree.org"
+  ],
+  "lines": [
+    {
+      "text": "PLOP! Drop a solid rock into a pond and it sinks straight to the muddy bottom.",
+      "caps": "*PLOP! Drop a rock | and it sinks *STRAIGHT | *DOWN."
+    },
+    {
+      "text": "Now drop a hard solid ice cube into lemonade—BOING! It pops right back up!",
+      "caps": "Drop hard solid *ICE— | *BOING! It pops right back *UP!"
+    },
+    {
+      "text": "Hold on! Most liquids pack tighter and heavier when frozen. Why is water weird?",
+      "caps": "Most liquids get *HEAVIER | when frozen. Why is water *WEIRD?"
+    },
+    {
+      "text": "Inside liquid water, tiny H2O molecules wiggle close together like kids at recess.",
+      "caps": "Water molecules *WIGGLE | close together like kids at *RECESS."
+    },
+    {
+      "text": "As water freezes below thirty-two degrees, those molecules lock arms into wide hexagons!",
+      "caps": "Frozen water locks arms | into *WIDE* crystal *HEXAGONS!"
+    },
+    {
+      "text": "Those airy crystal rings hold hidden empty space inside—so ice spreads wider and lighter!",
+      "caps": "Hidden empty *SPACE | makes ice *LIGHTER | than liquid!"
+    },
+    {
+      "text": "And guess why this superpower saves Earth's winter fish?",
+      "caps": "Guess how this *SUPERPOWER | saves winter *FISH?"
+    },
+    {
+      "text": "Floating ice forms a cozy blanket on top of lakes so frogs and fish swim safely underneath!",
+      "caps": "Floating ice makes a *BLANKET | so fish swim *SAFELY | *UNDERNEATH!"
+    },
+    {
+      "text": "Dive into cool chemistry and subscribe to BabyBeats Rhymo!",
+      "caps": "Dive into *COOL chemistry | and *SUBSCRIBE to | *BABYBEATS *RHYMO!"
+    }
+  ]
+}

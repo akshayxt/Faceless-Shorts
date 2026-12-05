@@ -1,0 +1,52 @@
+{
+  "title": "Why Does Your Tummy Growl When You Are Hungry?",
+  "thumb_text": "TUMMY RUMBLE SECRET!",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "music": "bed",
+  "lead": 0.35,
+  "gap": 0.25,
+  "outro": 0.85,
+  "sources": [
+    "https://kidshealth.org",
+    "https://www.zerotothree.org"
+  ],
+  "lines": [
+    {
+      "text": "GRUMBLE! Silent classroom, math quiz, and suddenly your tummy roars like a tiger!",
+      "caps": "*GRUMBLE! Quiet classroom, | and your tummy *ROARS | like a *TIGER!"
+    },
+    {
+      "text": "Relax! There is no tiny dinosaur trapped inside your belly—just teamwork!",
+      "caps": "No tiny *DINOSAUR! | Just muscle *TEAMWORK!"
+    },
+    {
+      "text": "Even when your stomach is totally empty, smooth muscular waves keep squeezing downward!",
+      "caps": "Smooth muscle *WAVES | keep squeezing *DOWNWARD!"
+    },
+    {
+      "text": "Why? Your digestive crew runs a sweeping cycle every two hours to scrub crumbs clean!",
+      "caps": "Your digestive *CREW | scrubs leftover crumbs *CLEAN!"
+    },
+    {
+      "text": "When food fills your stomach, it muffles those squishing noises like a soft pillow.",
+      "caps": "Food *MUFFLES | those noises like a soft *PILLOW."
+    },
+    {
+      "text": "When your belly is empty, those strong squeezes push gas bubbles and liquid through hollow walls!",
+      "caps": "Empty walls echo *GAS | and liquid *BUBBLES!"
+    },
+    {
+      "text": "Scientists even gave that funny belly music a giant name: borborygmi!",
+      "caps": "Funny name: | *BORBORYGMI!"
+    },
+    {
+      "text": "It simply means: Fuel tank low—time for a healthy crunch and water!",
+      "caps": "Means: *FUEL TANK LOW— | time for a healthy *CRUNCH!"
+    },
+    {
+      "text": "Feed your curious brain and subscribe to BabyBeats Rhymo!",
+      "caps": "Feed your *CURIOUS brain | and *SUBSCRIBE to | *BABYBEATS *RHYMO!"
+    }
+  ]
+}

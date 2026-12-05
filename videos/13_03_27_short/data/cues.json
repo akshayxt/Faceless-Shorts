@@ -1,0 +1,82 @@
+{
+ "duration": 47.899,
+ "cues": [
+  {
+   "t": 0,
+   "type": "whoosh"
+  },
+  {
+   "t": 0.4,
+   "type": "pop"
+  },
+  {
+   "t": 5.528,
+   "type": "whoosh"
+  },
+  {
+   "t": 5.828,
+   "type": "alarm",
+   "dur": 0.6
+  },
+  {
+   "t": 10.507,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.807,
+   "type": "alarm",
+   "dur": 0.8
+  },
+  {
+   "t": 16.444,
+   "type": "whoosh"
+  },
+  {
+   "t": 16.844,
+   "type": "pop"
+  },
+  {
+   "t": 22.427,
+   "type": "whoosh"
+  },
+  {
+   "t": 22.827,
+   "type": "pop"
+  },
+  {
+   "t": 27.565,
+   "type": "whoosh"
+  },
+  {
+   "t": 27.965,
+   "type": "sparkle",
+   "dur": 1
+  },
+  {
+   "t": 33.462,
+   "type": "whoosh"
+  },
+  {
+   "t": 33.862,
+   "type": "sparkle",
+   "dur": 1
+  },
+  {
+   "t": 38.84,
+   "type": "whoosh"
+  },
+  {
+   "t": 39.19,
+   "type": "pop"
+  },
+  {
+   "t": 43.347,
+   "type": "whoosh"
+  },
+  {
+   "t": 43.747,
+   "type": "sparkle",
+   "dur": 1.2
+  }
+ ]
+}

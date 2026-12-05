@@ -1,0 +1,52 @@
+{
+  "title": "Ollie Octopus's Too-Many-Promises Day: Learning to Say No!",
+  "thumb_text": "SMART PROMISES WIN!",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "music": "bed",
+  "lead": 0.35,
+  "gap": 0.25,
+  "outro": 0.85,
+  "sources": [
+    "https://kidshealth.org",
+    "https://www.zerotothree.org"
+  ],
+  "lines": [
+    {
+      "text": "With eight wiggly arms, Ollie Octopus thought he could help every sea creature at once!",
+      "caps": "With *EIGHT arms, | Ollie tried helping *EVERYONE | at *ONCE!"
+    },
+    {
+      "text": "Bake starfish cupcakes at three! Paint crabby's boat at three! Juggle clams at three!",
+      "caps": "Cupcakes at *THREE! | Boat at *THREE! | Clams at *THREE!"
+    },
+    {
+      "text": "SPLAT! Cupcake frosting landed on the boat while clams rolled across the seafloor!",
+      "caps": "*SPLAT! Frosting hit the *BOAT | while clams rolled *AWAY!"
+    },
+    {
+      "text": "Ollie slumped on a coral pillow with eight tangled, exhausted arms.",
+      "caps": "Ollie slumped with *EIGHT | tangled, exhausted *ARMS."
+    },
+    {
+      "text": "Rhymo swam gently beside him: Having eight arms does not mean stretching yourself thin!",
+      "caps": "Eight arms still need *FOCUS, | not stretching *THIN!"
+    },
+    {
+      "text": "Next morning, Ollie checked his shell planner and picked TWO jobs he could rock!",
+      "caps": "Ollie picked *TWO* | jobs he could *ROCK!"
+    },
+    {
+      "text": "I would love to help paint after cupcakes finish at four, he told Crabby honestly!",
+      "caps": "I'll help *AFTER | cupcakes at four, he said *HONESTLY!"
+    },
+    {
+      "text": "Fresh golden cupcakes AND a gleaming red boat—everyone cheered for reliable Ollie!",
+      "caps": "Golden cupcakes AND a *GLEAMING* | boat—*RELIABLE* Ollie!"
+    },
+    {
+      "text": "Keep promises smart and subscribe to BabyBeats Rhymo!",
+      "caps": "Keep promises *SMART | and *SUBSCRIBE to | *BABYBEATS *RHYMO!"
+    }
+  ]
+}

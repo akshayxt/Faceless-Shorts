@@ -1,0 +1,52 @@
+{
+  "title": "How Do Chameleons Really Change Colors? Crystal Mirrors!",
+  "thumb_text": "CHAMELEON COLOR SECRET!",
+  "voice": "am_puck",
+  "speed": 1.05,
+  "music": "bed",
+  "lead": 0.35,
+  "gap": 0.25,
+  "outro": 0.85,
+  "sources": [
+    "https://kidshealth.org",
+    "https://www.zerotothree.org"
+  ],
+  "lines": [
+    {
+      "text": "POOF! Watch a calm green chameleon turn fiery orange in less than ten seconds!",
+      "caps": "*POOF! Calm green | turns fiery *ORANGE | in ten *SECONDS!"
+    },
+    {
+      "text": "Did you think chameleons change color mostly to hide? Plot twist—not always!",
+      "caps": "Mostly to *HIDE? | Plot twist—*NOT* | *ALWAYS!"
+    },
+    {
+      "text": "They mostly flash bright colors to show feelings, cool down, or signal friends!",
+      "caps": "They flash colors to show *FEELINGS | and *COOL DOWN!"
+    },
+    {
+      "text": "How does their skin shift shades faster than traffic lights?",
+      "caps": "How does skin shift *FASTER | than traffic *LIGHTS?"
+    },
+    {
+      "text": "Beneath clear outer skin sit rows of microscopic crystal tiles like tiny mirrors!",
+      "caps": "Microscopic *CRYSTAL | tiles sit like tiny *MIRRORS!"
+    },
+    {
+      "text": "When a chameleon is relaxed, the crystals pack tight and bounce cool blue and green light!",
+      "caps": "Packed *TIGHT, | crystals bounce *GREEN* | *LIGHT!"
+    },
+    {
+      "text": "When excited, the lizard stretches its skin—widening gaps between crystal mirrors!",
+      "caps": "Stretched *WIDE, | crystal gaps *CHANGE* | the *BOUNCE!"
+    },
+    {
+      "text": "Now yellow, fiery orange, and bright red waves bounce back to your eyes!",
+      "caps": "Fiery *ORANGE | and *RED | bounce straight *BACK!"
+    },
+    {
+      "text": "Discover nature's hidden magic and subscribe to BabyBeats Rhymo!",
+      "caps": "Discover *NATURE magic | and *SUBSCRIBE to | *BABYBEATS *RHYMO!"
+    }
+  ]
+}
