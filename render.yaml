@@ -15,7 +15,7 @@ services:
       - key: AUTO_INTERVAL_HOURS
         value: "6"
       - key: KEEP_ALIVE_MINUTES
-        value: "5"
+        value: "9"
       - key: GITHUB_REPOSITORY
         value: akshayxt/Faceless-Shorts
       - key: GITHUB_BRANCH
