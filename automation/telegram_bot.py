@@ -94,7 +94,7 @@ BOT_COMMANDS: list[dict[str, str]] = [
     # Video Privacy & Autopilot Controls
     {"command": "public", "description": "Set video privacy to public (/public <id>)"},
     {"command": "private", "description": "Set video privacy to private (/private <id>)"},
-    {"command": "queue", "description": "Browse all 31 videos with status & links"},
+    {"command": "queue", "description": "Browse all queued videos with status & links"},
     {"command": "pending", "description": "Show remaining READY_FOR_UPLOAD videos"},
     {"command": "scheduled", "description": "Show YouTube scheduled videos & times"},
     {"command": "uploaded", "description": "Show live published YouTube videos"},
@@ -162,7 +162,7 @@ BOT_COMMANDS: list[dict[str, str]] = [
     {"command": "boostcommit", "description": "Group chat archiver & periodic GitHub sync (/boostcommit -on [t] | -off)"},
 ]
 _KNOWN_CMD_SET = {c["command"] for c in BOT_COMMANDS} | {
-    "dash", "do", "ai", "inbox", "logs", "setpublic", "setprivate", "chatsync", "makeupload"
+    "dash", "do", "ai", "inbox", "logs", "setpublic", "setprivate", "chatsync", "makeupload", "ping", "details"
 }
 
 
@@ -355,7 +355,7 @@ GROUP_MOD_COMMANDS = {
 }
 
 
-PUBLIC_COMMANDS = {"start", "help", "ping", "details", "links"}
+PUBLIC_COMMANDS = {"start", "help", "ping", "alive", "details", "links"}
 
 
 def is_authorized_actor(user_id: int | None, chat_id: int | str, chat_type: str, cmd: str | None = None) -> bool:
@@ -1621,8 +1621,11 @@ def handle_webhook_update(
         uname = str(from_u.get("first_name") or from_u.get("username") or "Owner")
         text, kb = build_start_view(uname, chat_type, get_state())
         _dispatch_start_media(chat_id, text, kb, reply_to=msg_id)
-    elif cmd == "alive":
+    elif cmd in ("alive", "ping"):
         _dispatch_alive_media(chat_id, get_state(), reply_to=msg_id)
+    elif cmd == "details":
+        text, kb = build_details_view(get_state())
+        _dispatch_message(chat_id, text, kb, reply_to=msg_id)
     elif cmd == "help":
         text, kb = build_help_view()
         _dispatch_message(chat_id, text, kb, reply_to=msg_id)
