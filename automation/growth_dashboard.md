@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-12-06 10:06:29 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-12-06 10:07:14 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,7 +17,7 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `3` days / **`1666.7` subs/day** |
-| Videos Rendered & Verified | **`125`** (`117` uploaded/scheduled, `8` remaining) |
+| Videos Rendered & Verified | **`125`** (`118` uploaded/scheduled, `7` remaining) |
 | Real-Time US SEO Sync | `2026-12-05T11:33:19.426777+05:30` |
 | Topic Backlog Remaining | `1` pending out of `113` scored |
 
@@ -140,7 +140,7 @@
 | `03_03_27_short` | short | How Do Honeybees Make Sweet Honey? Bubble Magic! | 62/100 | 2027-03-03 15:30:00 EST | 1080x1920, 42.17s | `SCHEDULED` | [03_03_27_short.mp4](videos/03_03_27_short/renders/03_03_27_short.mp4) |
 | `04_03_27_short` | short | Nora's Secret Apology Note: Fixing Hurt Feelings! | 66/100 | 2027-03-04 15:30:00 EST | 1080x1920, 43.93s | `SCHEDULED` | [04_03_27_short.mp4](videos/04_03_27_short/renders/04_03_27_short.mp4) |
 | `05_03_27_short` | short | Why Does Lightning Flash Before Thunder Booms? | 66/100 | 2027-03-05 15:30:00 EST | 1080x1920, 46.43s | `SCHEDULED` | [05_03_27_short.mp4](videos/05_03_27_short/renders/05_03_27_short.mp4) |
-| `06_03_27_short` | short | Barnaby Bear's Waiting Game: Why Patience Tastes Sweet! | —/100 | 2027-03-06 15:30:00 EST | 1080x1920, 42.96s | `READY_FOR_UPLOAD` | [06_03_27_short.mp4](videos/06_03_27_short/renders/06_03_27_short.mp4) |
+| `06_03_27_short` | short | Barnaby Bear's Waiting Game: Why Patience Tastes Sweet! | —/100 | 2027-03-06 15:30:00 EST | 1080x1920, 42.96s | `SCHEDULED` | [06_03_27_short.mp4](videos/06_03_27_short/renders/06_03_27_short.mp4) |
 | `07_03_27_short` | short | Why Do Owls Spin Their Heads Almost All the Way Around? | —/100 | 2027-03-07 15:30:00 EST | 1080x1920, 45.37s | `READY_FOR_UPLOAD` | [07_03_27_short.mp4](videos/07_03_27_short/renders/07_03_27_short.mp4) |
 | `08_03_27_short` | short | Toby the Elephant Who Listened to Tiny Voices! | —/100 | 2027-03-08 15:30:00 EST | 1080x1920, 46.92s | `READY_FOR_UPLOAD` | [08_03_27_short.mp4](videos/08_03_27_short/renders/08_03_27_short.mp4) |
 | `09_03_27_short` | short | Why Do Onions Make You Cry? The Ninja Gas Defense! | —/100 | 2027-03-09 15:30:00 EST | 1080x1920, 45.83s | `SCHEDULED` | [09_03_27_short.mp4](videos/09_03_27_short/renders/09_03_27_short.mp4) |
