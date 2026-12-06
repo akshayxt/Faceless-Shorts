@@ -1,6 +1,6 @@
 {
-  "last_updated_ist": "2026-12-04 23:34:23 IST",
-  "total_archived": 115,
+  "last_updated_ist": "2026-12-06 10:06:26 IST",
+  "total_archived": 117,
   "videos": [
     {
       "id": "day01_short",
@@ -1153,6 +1153,26 @@
       "publish_date": "2027-03-05T20:30:00Z",
       "format": "short",
       "archived_at_ist": "2026-12-04 23:34:23 IST"
+    },
+    {
+      "id": "09_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\09_03_27_short\\renders\\09_03_27_short.mp4",
+      "title": "Why Do Onions Make You Cry? The Ninja Gas Defense!",
+      "youtube_video_id": "byNLIdC5YXo",
+      "uploaded_date": "2026-12-06T10:06:21.391985+05:30",
+      "publish_date": "2027-03-09T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-06 10:06:21 IST"
+    },
+    {
+      "id": "10_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\10_03_27_short\\renders\\10_03_27_short.mp4",
+      "title": "Ruby's Messy Backpack Rescue: A Place for Everything!",
+      "youtube_video_id": "C-mja7nGd4Q",
+      "uploaded_date": "2026-12-06T10:06:26.949380+05:30",
+      "publish_date": "2027-03-10T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-06 10:06:26 IST"
     }
   ]
 }

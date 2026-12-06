@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-12-06 10:04:59 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-12-06 10:06:29 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,7 +17,7 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `3` days / **`1666.7` subs/day** |
-| Videos Rendered & Verified | **`125`** (`115` uploaded/scheduled, `10` remaining) |
+| Videos Rendered & Verified | **`125`** (`117` uploaded/scheduled, `8` remaining) |
 | Real-Time US SEO Sync | `2026-12-05T11:33:19.426777+05:30` |
 | Topic Backlog Remaining | `1` pending out of `113` scored |
 
@@ -143,8 +143,8 @@
 | `06_03_27_short` | short | Barnaby Bear's Waiting Game: Why Patience Tastes Sweet! | —/100 | 2027-03-06 15:30:00 EST | 1080x1920, 42.96s | `READY_FOR_UPLOAD` | [06_03_27_short.mp4](videos/06_03_27_short/renders/06_03_27_short.mp4) |
 | `07_03_27_short` | short | Why Do Owls Spin Their Heads Almost All the Way Around? | —/100 | 2027-03-07 15:30:00 EST | 1080x1920, 45.37s | `READY_FOR_UPLOAD` | [07_03_27_short.mp4](videos/07_03_27_short/renders/07_03_27_short.mp4) |
 | `08_03_27_short` | short | Toby the Elephant Who Listened to Tiny Voices! | —/100 | 2027-03-08 15:30:00 EST | 1080x1920, 46.92s | `READY_FOR_UPLOAD` | [08_03_27_short.mp4](videos/08_03_27_short/renders/08_03_27_short.mp4) |
-| `09_03_27_short` | short | Why Do Onions Make You Cry? The Ninja Gas Defense! | —/100 | 2027-03-09 15:30:00 EST | 1080x1920, 45.83s | `READY_FOR_UPLOAD` | [09_03_27_short.mp4](videos/09_03_27_short/renders/09_03_27_short.mp4) |
-| `10_03_27_short` | short | Ruby's Messy Backpack Rescue: A Place for Everything! | —/100 | 2027-03-10 15:30:00 EST | 1080x1920, 44.62s | `READY_FOR_UPLOAD` | [10_03_27_short.mp4](videos/10_03_27_short/renders/10_03_27_short.mp4) |
+| `09_03_27_short` | short | Why Do Onions Make You Cry? The Ninja Gas Defense! | —/100 | 2027-03-09 15:30:00 EST | 1080x1920, 45.83s | `SCHEDULED` | [09_03_27_short.mp4](videos/09_03_27_short/renders/09_03_27_short.mp4) |
+| `10_03_27_short` | short | Ruby's Messy Backpack Rescue: A Place for Everything! | —/100 | 2027-03-10 15:30:00 EST | 1080x1920, 44.62s | `SCHEDULED` | [10_03_27_short.mp4](videos/10_03_27_short/renders/10_03_27_short.mp4) |
 | `11_03_27_short` | short | Why Does Ice Float on Water Instead of Sinking? | —/100 | 2027-03-11 15:30:00 EST | 1080x1920, 48.76s | `READY_FOR_UPLOAD` | [11_03_27_short.mp4](videos/11_03_27_short/renders/11_03_27_short.mp4) |
 | `12_03_27_short` | short | Kip the Chameleon Who Tried Blending In Too Much! | —/100 | 2027-03-12 15:30:00 EST | 1080x1920, 45.83s | `READY_FOR_UPLOAD` | [12_03_27_short.mp4](videos/12_03_27_short/renders/12_03_27_short.mp4) |
 | `13_03_27_short` | short | Why Does Your Tummy Growl When You Are Hungry? | —/100 | 2027-03-13 15:30:00 EST | 1080x1920, 47.9s | `READY_FOR_UPLOAD` | [13_03_27_short.mp4](videos/13_03_27_short/renders/13_03_27_short.mp4) |
