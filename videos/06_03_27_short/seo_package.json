@@ -1,0 +1,123 @@
+{
+  "topic_id": "06_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Barnaby Bear's Waiting Game: Why Patience Tastes Sweet!",
+      "chars": 55,
+      "score": 80,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Barnaby Bear's Waiting Game: Why...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Barnaby Bear's Waiting Game: Why Patience Tastes Sweet!",
+  "selected_title_lint": {
+    "title": "Barnaby Bear's Waiting Game: Why Patience Tastes Sweet!",
+    "chars": 55,
+    "score": 80,
+    "issues": [
+      [
+        "mobile",
+        "a mobile feed shows about \"Barnaby Bear's Waiting Game: Why...\" - check the subject survives"
+      ],
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ]
+    ],
+    "good": [
+      "55 characters, inside the 60-character desktop cut",
+      "thumbnail and title carry different words"
+    ]
+  },
+  "thumb_text": "GOOD THINGS WAIT!",
+  "hook_lint": {
+    "hook": "Barnaby couldn't wait five minutes for his strawberry pie to cool—ouch, or wait for the surprise double scoop?",
+    "properties": {
+      "SPECIFICITY": 34,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 42,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "The Question",
+    "matched": 1
+  },
+  "primary_keyword": "patience moral story for kids cartoon",
+  "supporting_keywords": [
+    "waiting patiently story children",
+    "marshmallow patience lesson",
+    "impulse control kids"
+  ],
+  "target_search_queries": [
+    "patience moral story for kids cartoon",
+    "patience moral story",
+    "be patient moral story",
+    "marshmallow patience test"
+  ],
+  "realtime_seo": {
+    "mode": "live_us_autocomplete_and_trends",
+    "fetched_at_ist": "2026-12-05T11:33:15.855502+05:30",
+    "live_yt_suggest_queries": [
+      "patience moral story",
+      "be patient moral story",
+      "marshmallow patience test",
+      "marshmallow guitar"
+    ],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": [
+      "#shorts",
+      "#facts",
+      "#kids",
+      "#humanbodyfacts",
+      "#sciencefacts"
+    ]
+  },
+  "description": "Barnaby Bear's Waiting Game: Why Patience Tastes Sweet! — Barnaby couldn't wait five minutes for his strawberry pie to cool—ouch, or wait for the surprise double scoop?\nKids science answer for \"patience moral story for kids cartoon\" with fun 2D animation by BabyBeats Rhymo!\n\nRushing often spoils the fun; waiting calmly and giving things the right time brings bigger, better rewards.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nPopular Kids Science Searches (US):\n- patience moral story\n- be patient moral story\n- marshmallow patience test\n- marshmallow guitar\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts #facts",
+  "tags": [
+    "patience moral story",
+    "be patient moral story",
+    "marshmallow patience test",
+    "marshmallow guitar",
+    "patience moral story for kids cartoon",
+    "waiting patiently story children",
+    "marshmallow patience lesson",
+    "impulse control kids",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids",
+    "youtube shorts",
+    "shorts"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts",
+    "#facts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}
