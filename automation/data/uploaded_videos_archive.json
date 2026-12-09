@@ -1,6 +1,6 @@
 {
-  "last_updated_ist": "2026-12-07 11:52:13 IST",
-  "total_archived": 119,
+  "last_updated_ist": "2026-12-09 11:00:41 IST",
+  "total_archived": 120,
   "videos": [
     {
       "id": "day01_short",
@@ -1193,6 +1193,16 @@
       "publish_date": "2027-03-07T20:30:00Z",
       "format": "short",
       "archived_at_ist": "2026-12-07 11:52:13 IST"
+    },
+    {
+      "id": "08_03_27_short",
+      "file_name": "G:\\Faceless-Shorts\\videos\\08_03_27_short\\renders\\08_03_27_short.mp4",
+      "title": "Toby the Elephant Who Listened to Tiny Voices!",
+      "youtube_video_id": null,
+      "uploaded_date": "2026-12-09 11:00:41 IST",
+      "publish_date": "2027-03-08T20:30:00Z",
+      "format": "short",
+      "archived_at_ist": "2026-12-09 11:00:41 IST"
     }
   ]
 }
