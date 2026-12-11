@@ -1,7 +1,7 @@
 # YouTube 5,000 Subscriber Autopilot Dashboard — BabyBeats Rhymo
 
 > [!NOTE]
-> Live workspace dashboard updated automatically at `2026-12-09 11:00:41 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
+> Live workspace dashboard updated automatically at `2026-12-11 09:57:18 IST` by [`refresh_dashboard.py`](file:///G:/Faceless-Shorts/automation/refresh_dashboard.py).
 > Channel counts remain at baseline until live YouTube OAuth / Zapier MCP telemetry pulls post-upload data (never fabricated).
 
 ## 1. Channel Identity & Campaign Telemetry
@@ -17,8 +17,8 @@
 | Starting / Current Subscribers | `0` / `0` *(pending live analytics pull)* |
 | Net Gained / Remaining | `0` / `5000` |
 | Remaining Days / Required Daily Rate | `1` days / **`5000.0` subs/day** |
-| Videos Rendered & Verified | **`125`** (`120` uploaded/scheduled, `5` remaining) |
-| Real-Time US SEO Sync | `2026-12-05T11:33:19.426777+05:30` |
+| Videos Rendered & Verified | **`125`** (`125` uploaded/scheduled, `0` remaining) |
+| Real-Time US SEO Sync | `2026-12-11T09:56:50.400769+05:30` |
 | Topic Backlog Remaining | `1` pending out of `113` scored |
 
 ## 2. Production & Upload Queue Status
@@ -145,11 +145,11 @@
 | `08_03_27_short` | short | Toby the Elephant Who Listened to Tiny Voices! | —/100 | 2027-03-08 15:30:00 EST | 1080x1920, 46.92s | `SCHEDULED` | [08_03_27_short.mp4](videos/08_03_27_short/renders/08_03_27_short.mp4) |
 | `09_03_27_short` | short | Why Do Onions Make You Cry? The Ninja Gas Defense! | —/100 | 2027-03-09 15:30:00 EST | 1080x1920, 45.83s | `SCHEDULED` | [09_03_27_short.mp4](videos/09_03_27_short/renders/09_03_27_short.mp4) |
 | `10_03_27_short` | short | Ruby's Messy Backpack Rescue: A Place for Everything! | —/100 | 2027-03-10 15:30:00 EST | 1080x1920, 44.62s | `SCHEDULED` | [10_03_27_short.mp4](videos/10_03_27_short/renders/10_03_27_short.mp4) |
-| `11_03_27_short` | short | Why Does Ice Float on Water Instead of Sinking? | —/100 | 2027-03-11 15:30:00 EST | 1080x1920, 48.76s | `READY_FOR_UPLOAD` | [11_03_27_short.mp4](videos/11_03_27_short/renders/11_03_27_short.mp4) |
-| `12_03_27_short` | short | Kip the Chameleon Who Tried Blending In Too Much! | —/100 | 2027-03-12 15:30:00 EST | 1080x1920, 45.83s | `READY_FOR_UPLOAD` | [12_03_27_short.mp4](videos/12_03_27_short/renders/12_03_27_short.mp4) |
-| `13_03_27_short` | short | Why Does Your Tummy Growl When You Are Hungry? | —/100 | 2027-03-13 15:30:00 EST | 1080x1920, 47.9s | `READY_FOR_UPLOAD` | [13_03_27_short.mp4](videos/13_03_27_short/renders/13_03_27_short.mp4) |
-| `14_03_27_short` | short | Tilly's Library Whisper: Respecting Quiet Spaces! | —/100 | 2027-03-14 15:30:00-04:00 | 1080x1920, 47.45s | `READY_FOR_UPLOAD` | [14_03_27_short.mp4](videos/14_03_27_short/renders/14_03_27_short.mp4) |
-| `15_03_27_short` | short | How Do Chameleons Really Change Colors? Crystal Mirrors! | —/100 | 2027-03-15 15:30:00-04:00 | 1080x1920, 46.5s | `READY_FOR_UPLOAD` | [15_03_27_short.mp4](videos/15_03_27_short/renders/15_03_27_short.mp4) |
+| `11_03_27_short` | short | Why Does Ice Float on Water Instead of Sinking? | 66/100 | 2027-03-11 15:30:00 EST | 1080x1920, 48.76s | `SCHEDULED` | [11_03_27_short.mp4](videos/11_03_27_short/renders/11_03_27_short.mp4) |
+| `12_03_27_short` | short | Kip the Chameleon Who Tried Blending In Too Much! | 80/100 | 2027-03-12 15:30:00 EST | 1080x1920, 45.83s | `SCHEDULED` | [12_03_27_short.mp4](videos/12_03_27_short/renders/12_03_27_short.mp4) |
+| `13_03_27_short` | short | Why Does Your Tummy Growl When You Are Hungry? | 66/100 | 2027-03-13 15:30:00 EST | 1080x1920, 47.9s | `SCHEDULED` | [13_03_27_short.mp4](videos/13_03_27_short/renders/13_03_27_short.mp4) |
+| `14_03_27_short` | short | Tilly's Library Whisper: Respecting Quiet Spaces! | 62/100 | 2027-03-14 15:30:00-04:00 | 1080x1920, 47.45s | `SCHEDULED` | [14_03_27_short.mp4](videos/14_03_27_short/renders/14_03_27_short.mp4) |
+| `15_03_27_short` | short | How Do Chameleons Really Change Colors? Crystal Mirrors! | 80/100 | 2027-03-15 15:30:00-04:00 | 1080x1920, 46.5s | `SCHEDULED` | [15_03_27_short.mp4](videos/15_03_27_short/renders/15_03_27_short.mp4) |
 
 ### Publishing Status Note
 - Automated unattended publishing runs via [`youtube_direct_upload.py`](file:///G:/Faceless-Shorts/automation/youtube_direct_upload.py) once Google OAuth credentials (`client_secrets.json`) are placed in `G:/Faceless-Shorts/automation/creds/`, **or** by opening a fresh chat session where `zapier_zapier` MCP tools are loaded and triggering upload from `upload_queue.json`.

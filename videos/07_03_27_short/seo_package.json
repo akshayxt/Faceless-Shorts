@@ -1,0 +1,139 @@
+{
+  "topic_id": "07_03_27",
+  "format": "short",
+  "title_options": [
+    {
+      "title": "Owls Can't Move Their Eyes!",
+      "chars": 27,
+      "score": 94,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Owls Can't Move Their Eyes! #Shorts",
+      "chars": 35,
+      "score": 94,
+      "issues": [
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    },
+    {
+      "title": "Why Do Owls Spin Their Heads Almost All the Way Around?",
+      "chars": 55,
+      "score": 84,
+      "issues": [
+        [
+          "mobile",
+          "a mobile feed shows about \"Why Do Owls Spin Their Heads Almost All...\" - check the subject survives"
+        ],
+        [
+          "no-number",
+          "no number, date or name - the most reliable single fix"
+        ]
+      ]
+    }
+  ],
+  "selected_title": "Owls Can't Move Their Eyes!",
+  "selected_title_lint": {
+    "title": "Owls Can't Move Their Eyes!",
+    "chars": 27,
+    "score": 94,
+    "issues": [
+      [
+        "no-number",
+        "no number, date or name - the most reliable single fix"
+      ]
+    ]
+  },
+  "thumb_text": "270-DEGREE OWL NECK!",
+  "hook_lint": {
+    "hook": "CRUNCH! Did that owl just twist its head backward like a spinning top?! How does it not hurt its neck?!",
+    "properties": {
+      "SPECIFICITY": 36,
+      "ADDRESS": 26,
+      "STAKES": 22,
+      "CURIOSITY": 41,
+      "BREVITY": 100
+    },
+    "verdict": 36,
+    "band": "WEAK",
+    "formula": "Unclassified",
+    "matched": 0
+  },
+  "primary_keyword": "why owls turn heads 270 degrees kids",
+  "supporting_keywords": [
+    "owl eyes tube shaped facts",
+    "night hunter bird science",
+    "animal superpowers cartoon"
+  ],
+  "target_search_queries": [
+    "why owls turn heads 270 degrees kids",
+    "owl turning head 270 degrees",
+    "owl turning head 270",
+    "owls can't move their eyes"
+  ],
+  "realtime_seo": {
+    "mode": "live_us_autocomplete_and_trends",
+    "fetched_at_ist": "2026-12-05T11:33:15.855502+05:30",
+    "live_yt_suggest_queries": [
+      "owl turning head 270 degrees",
+      "owl turning head 270",
+      "owls can't move their eyes",
+      "owl big eyes meme",
+      "night hunter bird",
+      "night hunter animal"
+    ],
+    "matched_safe_us_trends": [],
+    "observed_us_hashtags": [
+      "#shorts",
+      "#facts",
+      "#kids",
+      "#humanbodyfacts",
+      "#sciencefacts"
+    ]
+  },
+  "description": "Owls Can't Move Their Eyes! — CRUNCH! Did that owl just twist its head backward like a spinning top?! How does it not hurt its neck?!\nKids science answer for \"why owls turn heads 270 degrees kids\" with fun 2D animation by BabyBeats Rhymo!\n\nOwls cannot roll their giant tube-shaped eyeballs sideways, so 14 extra neck bones let them swivel their heads 270 degrees smoothly.\n\nBabyBeats Rhymo creates kid-safe 2D science cartoons and funny educational stories every day for curious US kids and families!\n\nPopular Kids Science Searches (US):\n- owl turning head 270 degrees\n- owl turning head 270\n- owls can't move their eyes\n- owl big eyes meme\n- night hunter bird\n\nSources & Fact Check:\n- https://kidshealth.org\n- https://www.zerotothree.org\n\n#BabyBeatsRhymo #KidsScience #ScienceForKids #EducationalCartoons #Shorts #facts",
+  "tags": [
+    "owl turning head 270 degrees",
+    "owl turning head 270",
+    "owls can't move their eyes",
+    "owl big eyes meme",
+    "night hunter bird",
+    "night hunter animal",
+    "why owls turn heads 270 degrees kids",
+    "owl eyes tube shaped facts",
+    "night hunter bird science",
+    "animal superpowers cartoon",
+    "BabyBeats Rhymo",
+    "kids science cartoon",
+    "science for kids",
+    "educational cartoons for kids",
+    "fun facts for kids"
+  ],
+  "hashtags": [
+    "#BabyBeatsRhymo",
+    "#KidsScience",
+    "#ScienceForKids",
+    "#EducationalCartoons",
+    "#Shorts",
+    "#facts"
+  ],
+  "chapters": [],
+  "pinned_comment": "Did you know this before today? Drop your next curious science question below!",
+  "playlist_recommendation": "Funny Kids Myths & Animal Superpowers",
+  "youtube_settings": {
+    "category_id": "27",
+    "default_language": "en",
+    "default_audio_language": "en-US",
+    "made_for_kids": true,
+    "privacy_status": "public",
+    "contains_synthetic_media": false
+  }
+}

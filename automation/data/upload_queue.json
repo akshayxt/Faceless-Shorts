@@ -4105,9 +4105,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\11_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "C8-cuxeZDjs",
+      "youtube_url": "https://www.youtube.com/watch?v=C8-cuxeZDjs",
       "scheduled_publish_est": "2027-03-11T15:30:00-05:00",
       "publish_at": "2027-03-11T20:30:00Z",
       "video_specs": {
@@ -4116,7 +4116,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:57:37.459376+05:30"
+      "updated_at_ist": "2026-12-04T22:57:37.459376+05:30",
+      "seo_txt_path": "videos/11_03_27_short/renders/11_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-11T09:56:48.936838+05:30",
+      "realtime_seo_score": 66,
+      "realtime_seo_queries": [
+        "why does ice float kids science cartoon",
+        "why does ice float on water carrots science mystery",
+        "why does ice float on water 🧊 carrots science mystery",
+        "explain why ice floats on water"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-11T09:56:58.509495+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "12_03_27_short",
@@ -4129,9 +4141,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\12_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "bSeVd0lr66c",
+      "youtube_url": "https://www.youtube.com/watch?v=bSeVd0lr66c",
       "scheduled_publish_est": "2027-03-12T15:30:00-05:00",
       "publish_at": "2027-03-12T20:30:00Z",
       "video_specs": {
@@ -4140,7 +4152,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:45:44.165335+05:30"
+      "updated_at_ist": "2026-12-04T22:45:44.165335+05:30",
+      "seo_txt_path": "videos/12_03_27_short/renders/12_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-11T09:56:49.294244+05:30",
+      "realtime_seo_score": 80,
+      "realtime_seo_queries": [
+        "being yourself moral story for kids",
+        "chameleon are cool read aloud",
+        "chameleon spiritual meaning",
+        "chameleon books"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-11T09:57:03.227940+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "13_03_27_short",
@@ -4153,9 +4177,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\13_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "Vfz3sNhJDQU",
+      "youtube_url": "https://www.youtube.com/watch?v=Vfz3sNhJDQU",
       "scheduled_publish_est": "2027-03-13T15:30:00-05:00",
       "publish_at": "2027-03-13T20:30:00Z",
       "video_specs": {
@@ -4164,7 +4188,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:48:33.386861+05:30"
+      "updated_at_ist": "2026-12-04T22:48:33.386861+05:30",
+      "seo_txt_path": "videos/13_03_27_short/renders/13_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-11T09:56:49.665169+05:30",
+      "realtime_seo_score": 66,
+      "realtime_seo_queries": [
+        "why does stomach growl kids science cartoon",
+        "why does stomach growl",
+        "why does stomach rumble",
+        "why do stomach growl"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-11T09:57:09.255340+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "14_03_27_short",
@@ -4177,9 +4213,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\14_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "3NV19sry7nI",
+      "youtube_url": "https://www.youtube.com/watch?v=3NV19sry7nI",
       "scheduled_publish_est": "2027-03-14T15:30:00-04:00",
       "publish_at": "2027-03-14T19:30:00Z",
       "video_specs": {
@@ -4188,7 +4224,19 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:52:18.858609+05:30"
+      "updated_at_ist": "2026-12-04T22:52:18.858609+05:30",
+      "seo_txt_path": "videos/14_03_27_short/renders/14_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-11T09:56:50.040994+05:30",
+      "realtime_seo_score": 62,
+      "realtime_seo_queries": [
+        "respecting quiet spaces kids moral story",
+        "moral stories on respect",
+        "respect story in english",
+        "story on respecting others"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-11T09:57:13.892902+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     },
     {
       "id": "15_03_27_short",
@@ -4201,9 +4249,9 @@
       "seo_path": "G:\\Faceless-Shorts\\videos\\15_03_27_short\\seo_package.json",
       "made_for_kids": true,
       "category_id": "27",
-      "status": "READY_FOR_UPLOAD",
-      "youtube_video_id": null,
-      "youtube_url": null,
+      "status": "SCHEDULED",
+      "youtube_video_id": "TXykTmSne_Y",
+      "youtube_url": "https://www.youtube.com/watch?v=TXykTmSne_Y",
       "scheduled_publish_est": "2027-03-15T15:30:00-04:00",
       "publish_at": "2027-03-15T19:30:00Z",
       "video_specs": {
@@ -4212,9 +4260,21 @@
         "width": 1080,
         "height": 1920
       },
-      "updated_at_ist": "2026-12-04T22:57:38.958532+05:30"
+      "updated_at_ist": "2026-12-04T22:57:38.958532+05:30",
+      "seo_txt_path": "videos/15_03_27_short/renders/15_03_27_short_seo.txt",
+      "seo_updated_at_ist": "2026-12-11T09:56:50.400725+05:30",
+      "realtime_seo_score": 80,
+      "realtime_seo_queries": [
+        "how chameleons change color kids science",
+        "chameleon changing color science",
+        "how does a chameleon change colors",
+        "how does a chameleon change its colour"
+      ],
+      "upload_method": "zapier_mcp_cloud",
+      "uploaded_at_ist": "2026-12-11T09:57:18.131962+05:30",
+      "upload_note": "Uploaded via GitHub Actions cloud_autopilot + GitHub CDN"
     }
   ],
-  "realtime_seo_last_sync_ist": "2026-12-05T11:33:19.426777+05:30",
+  "realtime_seo_last_sync_ist": "2026-12-11T09:56:50.400769+05:30",
   "realtime_seo_us_trends_checked": 10
 }
